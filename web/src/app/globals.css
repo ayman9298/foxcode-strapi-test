@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* Design tokens extracted from the live foxcod.com build */
+@theme {
+  --color-primary-brand-25: #f8faff;
+  --color-primary-brand-50: #e9eefc;
+  --color-primary-brand-100: #d2ddf9;
+  --color-primary-brand-400: #4d79e7;
+  --color-primary-brand-500: #2058e1;
+  --color-primary-brand-700: #173ea0;
+  --color-primary-brand-900: #0d255f;
+  --color-primary-brand-dark: #131f3c;
+  --color-primary-gray-25: #fcfcfd;
+  --color-primary-gray-50: #f9fafb;
+  --color-primary-gray-100: #f2f4f7;
+  --color-primary-gray-200: #eaecf0;
+  --color-primary-gray-300: #d0d5dd;
+  --color-primary-gray-400: #98a2b3;
+  --color-primary-gray-500: #667085;
+  --color-primary-gray-600: #475467;
+  --color-primary-gray-700: #344054;
+  --color-primary-gray-800: #1d2939;
+  --color-primary-gray-900: #101828;
+  --color-primary-error-600: #d92d20;
+  --color-primary-success-positive: #007a29;
+  --text-body: 18px;
+  --text-h2: 36px;
+  --font-latin: var(--font-latin), ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
+  --animate-marquee: marquee 15s linear infinite;
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+  max-width: 1400px;
+}
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee { animation: marquee 15s linear infinite; }
+.glass { background: linear-gradient(116deg, rgba(255,255,255,.05), rgba(0,0,0,.05)); border: 1px solid rgba(52,64,84,.5); backdrop-filter: blur(12px); }
+.hero-art { background: linear-gradient(120deg, #0d255f, #2058e1 45%, #39e1e1); mask: linear-gradient(105deg, transparent 0 8%, #000 8% 22%, transparent 22% 26%, #000 26% 48%, transparent 48% 52%, #000 52% 74%, transparent 74% 78%, #000 78% 92%, transparent 92%); }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee { animation: none; }
+  html { scroll-behavior: auto; }
+}
