@@ -17,6 +17,13 @@
       "type": "component",
       "component": "elements.expertise-item",
       "repeatable": true
+    },
+    "overlayVideo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
     }
   }
 }

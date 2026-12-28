@@ -23,6 +23,11 @@
   --color-primary-gray-900: #101828;
   --color-primary-error-600: #d92d20;
   --color-primary-success-positive: #007a29;
+  --color-content-light: #708090;
+  --color-content-secondary: #434d56;
+  --color-content-border: #e2e6e9;
+  --color-secondary-dark: #141d32;
+  --color-primary-error-25: #fffbfa;
   --text-body: 18px;
   --text-h2: 36px;
   --font-latin: var(--font-latin), ui-sans-serif, system-ui, sans-serif;
@@ -37,11 +42,18 @@
 }
 
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes marquee-gap { from { transform: translateX(0); } to { transform: translateX(calc(-100% - var(--gap, 0.625rem))); } }
+.animate-marquee { animation: marquee-gap 10s linear infinite; }
 .marquee { animation: marquee 15s linear infinite; }
 .glass { background: linear-gradient(116deg, rgba(255,255,255,.05), rgba(0,0,0,.05)); border: 1px solid rgba(52,64,84,.5); backdrop-filter: blur(12px); }
 .hero-art { background: linear-gradient(120deg, #0d255f, #2058e1 45%, #39e1e1); mask: linear-gradient(105deg, transparent 0 8%, #000 8% 22%, transparent 22% 26%, #000 26% 48%, transparent 48% 52%, #000 52% 74%, transparent 74% 78%, #000 78% 92%, transparent 92%); }
 
 @media (prefers-reduced-motion: reduce) {
-  .marquee { animation: none; }
+  .marquee, .animate-marquee { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+.hand { font-family: 'Annie Use Your Telescope', 'Segoe Print', 'Bradley Hand', cursive; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }

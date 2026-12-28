@@ -65,6 +65,9 @@ const components = {
         title: req(str()), description: txt(), tags: txt({ description: LINES }),
         clientLogo: media(), image: media(), url: str(),
         theme: { type: 'enumeration', enum: ['light', 'dark', 'brand'], default: 'light' },
+        bgColor: str({ description: 'Mockup background colour, e.g. #D4EFF9' }),
+        layers: media(['images'], true),
+        layout: { type: 'enumeration', enum: ['oman-oil', 'al-yusr', 'ifit', 'tamluk'], default: 'oman-oil', description: 'Where the floating mockup layers sit' },
       },
     },
     'process-phase': {
@@ -86,7 +89,7 @@ const components = {
       displayName: 'Hero', icon: 'star',
       attributes: {
         title: req(txt({ description: HL })), paragraph: txt(), cta: comp('shared.link'),
-        ctaHoverText: str(), artwork: media(['images']), stats: comp('elements.stat', true), logos: media(['images'], true),
+        ctaHoverText: str(), artwork: media(['images']), videoUrl: str({ description: 'MP4 shown inside the logo shape (poster = artwork)' }), stats: comp('elements.stat', true), logos: media(['images'], true),
       },
     },
     about: {
@@ -102,7 +105,7 @@ const components = {
     },
     expertise: {
       displayName: 'Expertise areas', icon: 'puzzle',
-      attributes: { title: req(str()), paragraph: txt(), items: comp('elements.expertise-item', true) },
+      attributes: { title: req(str()), paragraph: txt(), items: comp('elements.expertise-item', true), overlayVideo: media(['videos']) },
     },
     'key-services': {
       displayName: 'Key services', icon: 'cube',
@@ -184,6 +187,7 @@ const contentTypes = {
       countries: txt({ description: LINES }), copyright: str(), privacyLabel: str(), privacyUrl: str(),
       deckLabel: str(), deckMeta: str(), deckUrl: str(),
       socialLinks: comp('shared.link', true), defaultSeo: comp('shared.seo'),
+      cookieTitle: str(), cookieText: txt(), cookieAgreement: str(), cookiePrivacyLabel: str(), cookieAccept: str(), cookieDecline: str(),
     },
   },
   lead: {

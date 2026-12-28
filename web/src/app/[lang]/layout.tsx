@@ -5,6 +5,7 @@ import { getGlobal } from '@/lib/strapi';
 import { dirOf, isLocale, locales, ui } from '@/lib/i18n';
 import { Footer, Header } from '@/components/chrome';
 import { BackToTop } from '@/components/client';
+import { CookieBanner, HeaderReveal, IntroStage, SmoothScroll } from '@/components/motion';
 import '../globals.css';
 
 const biennale = localFont({
@@ -52,10 +53,19 @@ export default async function LocaleLayout({ children, params }: LayoutProps<'/[
     <html lang={lang} dir={dirOf(lang)} className={`${biennale.variable} ${dinNext.variable} scroll-smooth`}>
       <body className={`antialiased ${lang === 'ar' ? 'font-arabic' : 'font-latin'}`}>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-white focus:px-4 focus:py-2">{ui[lang].skip}</a>
-        <Header g={g} locale={lang} />
-        <main id="main" className="relative">{children}</main>
+        <SmoothScroll />
+        <IntroStage>
+          <HeaderReveal><Header g={g} locale={lang} /></HeaderReveal>
+          <main id="main" className="relative">{children}</main>
+        </IntroStage>
         <Footer g={g} />
         <BackToTop label={ui[lang].scrollTop} />
+        {g.cookieTitle && (
+          <CookieBanner privacyUrl={g.privacyUrl} t={{
+            title: g.cookieTitle, text: g.cookieText || '', agreement: g.cookieAgreement || '', privacy: g.cookiePrivacyLabel || '',
+            accept: g.cookieAccept || 'OK', decline: g.cookieDecline || '×',
+          }} />
+        )}
       </body>
     </html>
   );

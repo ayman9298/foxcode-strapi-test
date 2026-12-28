@@ -1,12 +1,12 @@
 import type { Core } from '@strapi/strapi';
 
 /** Deep-populates every section so the frontend gets the whole page in one request. */
-const sections = {
+export const sections = {
   on: {
     'sections.hero': { populate: { cta: true, artwork: true, stats: true, logos: true } },
     'sections.about': { populate: { avatars: true, backgroundVideo: true, stats: true } },
-    'sections.portfolio': { populate: { projects: { populate: { clientLogo: true, image: true } } } },
-    'sections.expertise': { populate: { items: { populate: { icon: true } } } },
+    'sections.portfolio': { populate: { projects: { populate: { clientLogo: true, image: true, layers: true } } } },
+    'sections.expertise': { populate: { items: { populate: { icon: true } }, overlayVideo: true } },
     'sections.key-services': { populate: { items: { populate: { image: true } }, video: true } },
     'sections.solutions': { populate: { items: true, cta: true, backgroundVideo: true } },
     'sections.process': { populate: { phases: true, metrics: true } },

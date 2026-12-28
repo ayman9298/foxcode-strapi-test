@@ -1,6 +1,7 @@
 import type { Core } from '@strapi/strapi';
 import fs from 'node:fs';
 import path from 'node:path';
+import { sections as sectionsPopulate } from './api/home-page/middlewares/populate';
 
 /**
  * Bootstrap tasks (idempotent):
@@ -17,6 +18,7 @@ export default {
     await ensureWebhook(strapi);
     if (process.env.SEED_ON_BOOT === 'true') {
       await seed(strapi);
+      await upgradeContent(strapi);
       await ensureFrontendToken(strapi);
     }
   },
@@ -139,4 +141,68 @@ async function ensureFrontendToken(strapi: Core.Strapi) {
   });
   fs.writeFileSync(tokenFile, token.accessKey);
   strapi.log.info(`[seed] API token created -> ${tokenFile}`);
+}
+
+// ---------- content upgrades: fill NEW fields on existing content, never overwrite edits ----------
+const isMedia = (v: any) => v && typeof v === 'object' && 'mime' in v && 'url' in v;
+function toInput(v: any): any {
+  if (Array.isArray(v)) return v.every(isMedia) && v.length ? v.map((m) => m.id) : v.map(toInput);
+  if (isMedia(v)) return v.id;
+  if (v && typeof v === 'object') {
+    const out: Record<string, unknown> = {};
+    for (const [k, x] of Object.entries(v)) {
+      if (['documentId', 'createdAt', 'updatedAt', 'publishedAt', 'locale', 'localizations', 'createdBy', 'updatedBy'].includes(k)) continue;
+      out[k] = toInput(x);
+    }
+    return out;
+  }
+  return v;
+}
+const empty = (v: any) => v === null || v === undefined || v === '' || (Array.isArray(v) && v.length === 0);
+
+async function upgradeContent(strapi: Core.Strapi) {
+  const file = path.join(SEED_DIR, 'content.json');
+  if (!fs.existsSync(file)) return;
+  const content = JSON.parse(fs.readFileSync(file, 'utf8'));
+  for (const locale of ['en', 'ar']) {
+    const seedHome = content[locale].home;
+    const home: any = await strapi.documents('api::home-page.home-page').findFirst({ locale, status: 'draft', populate: { seo: { populate: { ogImage: true } }, sections: sectionsPopulate } as any });
+    if (home) {
+      let changed = false;
+      for (const s of home.sections || []) {
+        const twin = seedHome.sections.find((x: any) => x.__component === s.__component);
+        if (!twin) continue;
+        if (s.__component === 'sections.hero' && empty(s.videoUrl) && twin.videoUrl) { s.videoUrl = twin.videoUrl; changed = true; }
+        if (s.__component === 'sections.expertise' && empty(s.overlayVideo) && twin.overlayVideo) { s.overlayVideo = { id: await resolveMedia(strapi, twin.overlayVideo), mime: 'x', url: 'x' }; changed = true; }
+        if (s.__component === 'sections.portfolio') {
+          for (const [i, pr] of (s.projects || []).entries()) {
+            const tp = twin.projects[i]; if (!tp) continue;
+            if (empty(pr.bgColor)) { pr.bgColor = tp.bgColor; changed = true; }
+            if (empty(pr.layers)) {
+              // first upgrade: add the mockup layers and the matching layout preset
+              pr.layers = [];
+              for (const m of tp.layers) pr.layers.push({ id: await resolveMedia(strapi, m), mime: 'x', url: 'x' });
+              pr.layout = tp.layout; changed = true;
+            }
+          }
+        }
+      }
+      if (changed) {
+        const { id, ...rest } = toInput(home);
+        await strapi.documents('api::home-page.home-page').update({ documentId: home.documentId, locale, data: rest });
+        await strapi.documents('api::home-page.home-page').publish({ documentId: home.documentId, locale });
+        strapi.log.info(`[upgrade] home page (${locale}) got new animation fields`);
+      }
+    }
+    const g: any = await strapi.documents('api::global.global').findFirst({ locale, status: 'draft' });
+    if (g) {
+      const sg = content[locale].global; const data: Record<string, unknown> = {};
+      for (const k of ['cookieTitle', 'cookieText', 'cookieAgreement', 'cookiePrivacyLabel', 'cookieAccept', 'cookieDecline']) if (empty(g[k]) && sg[k]) data[k] = sg[k];
+      if (Object.keys(data).length) {
+        await strapi.documents('api::global.global').update({ documentId: g.documentId, locale, data });
+        await strapi.documents('api::global.global').publish({ documentId: g.documentId, locale });
+        strapi.log.info(`[upgrade] global (${locale}) got cookie banner text`);
+      }
+    }
+  }
 }

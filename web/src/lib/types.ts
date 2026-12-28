@@ -16,17 +16,17 @@ export type Stat = { id: number; value: string; label: string };
 type Base<T extends string> = { __component: T; id: number };
 
 export type HeroSection = Base<'sections.hero'> & {
-  title: string; paragraph?: string; cta?: Link | null; ctaHoverText?: string; artwork?: Media | null; stats: Stat[]; logos?: Media[] | null;
+  title: string; paragraph?: string; cta?: Link | null; ctaHoverText?: string; artwork?: Media | null; videoUrl?: string | null; stats: Stat[]; logos?: Media[] | null;
 };
 export type AboutSection = Base<'sections.about'> & {
   intro?: string; title: string; paragraph?: string; avatars?: Media[] | null; backgroundVideo?: Media | null; stats: Stat[];
 };
 export type PortfolioSection = Base<'sections.portfolio'> & {
   title: string; paragraph?: string;
-  projects: { id: number; title: string; description?: string; tags?: string; clientLogo?: Media | null; image?: Media | null; url?: string | null; theme?: string }[];
+  projects: { id: number; title: string; description?: string; tags?: string; clientLogo?: Media | null; image?: Media | null; url?: string | null; theme?: string; bgColor?: string | null; layers?: Media[] | null; layout?: string | null }[];
 };
 export type ExpertiseSection = Base<'sections.expertise'> & {
-  title: string; paragraph?: string; items: { id: number; title: string; text?: string; icon?: Media | null; bullets?: string }[];
+  title: string; paragraph?: string; overlayVideo?: Media | null; items: { id: number; title: string; text?: string; icon?: Media | null; bullets?: string }[];
 };
 export type KeyServicesSection = Base<'sections.key-services'> & {
   title: string; items: { id: number; text: string; image?: Media | null }[]; video?: Media | null;
@@ -69,6 +69,7 @@ export type GlobalSettings = {
   careerTitle?: string; careerText?: string; careerEmail?: string; workTitle?: string; workText?: string; workEmail?: string;
   phone?: string; countries?: string; copyright?: string; privacyLabel?: string; privacyUrl?: string;
   deckLabel?: string; deckMeta?: string; deckUrl?: string; socialLinks?: Link[]; defaultSeo?: Seo | null;
+  cookieTitle?: string; cookieText?: string; cookieAgreement?: string; cookiePrivacyLabel?: string; cookieAccept?: string; cookieDecline?: string;
 };
 
 /** "One item per line" fields -> array */

@@ -42,6 +42,28 @@
         "brand"
       ],
       "default": "light"
+    },
+    "bgColor": {
+      "type": "string",
+      "description": "Mockup background colour, e.g. #D4EFF9"
+    },
+    "layers": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": [
+        "oman-oil",
+        "al-yusr",
+        "ifit",
+        "tamluk"
+      ],
+      "default": "oman-oil",
+      "description": "Where the floating mockup layers sit"
     }
   }
 }

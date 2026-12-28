@@ -7,7 +7,7 @@ import { CmsImage, CmsLink, CmsVideo } from './ui';
 export function Header({ g, locale }: { g: GlobalSettings; locale: Locale }) {
   const other = otherLocale(locale);
   return (
-    <header className="sticky top-0 z-[60] border-b border-primary-gray-200 bg-white/90 py-4 backdrop-blur md:py-[22px]">
+    <header className="border-b border-primary-gray-200 bg-white py-4 md:py-[22px]">
       <div className="container mx-auto flex items-center justify-between max-sm:px-5">
         <NextLink href={`/${locale}`} aria-label={g.siteName}>
           <CmsImage media={g.logo} priority className="h-[26px] w-auto" sizes="158px" alt={g.siteName} />

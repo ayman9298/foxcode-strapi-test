@@ -25,6 +25,7 @@
      "artwork": {
       "$media": "assets/images/home/hero.jpeg"
      },
+     "videoUrl": "https://oblpty7onohkakmy.public.blob.vercel-storage.com/ooof-2-CSjWASkxUgnvNxv3inDmO4qIyBXPzO.mp4",
      "stats": [
       {
        "value": "21M+",
@@ -143,7 +144,17 @@
        "image": {
         "$media": "assets/images/home/mockups/oman-oil/oil.webp"
        },
-       "theme": "brand"
+       "theme": "brand",
+       "bgColor": "#D4EFF9",
+       "layout": "oman-oil",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/oman-oil/oman-oil-back.webp"
+        },
+        {
+         "$media": "assets/images/home/mockups/oman-oil/oman-oil-front.svg"
+        }
+       ]
       },
       {
        "title": "Finance Simplified :Al Yusr financing & leasing mobile application",
@@ -155,7 +166,17 @@
        "image": {
         "$media": "assets/images/home/mockups/alyusr/al-yusr.webp"
        },
-       "theme": "dark"
+       "theme": "dark",
+       "bgColor": "#F1F5F5",
+       "layout": "al-yusr",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/alyusr/top.svg"
+        },
+        {
+         "$media": "assets/images/home/mockups/alyusr/bot.svg"
+        }
+       ]
       },
       {
        "title": "Team Wellness, Reinvented: A Gamified Health Experience for Bank Muscat Employees",
@@ -167,7 +188,20 @@
        "image": {
         "$media": "assets/images/home/mockups/ifit/ifit.webp"
        },
-       "theme": "light"
+       "theme": "light",
+       "bgColor": "#FDEFF0",
+       "layout": "ifit",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/ifit/right.svg"
+        },
+        {
+         "$media": "assets/images/home/mockups/ifit/left.svg"
+        },
+        {
+         "$media": "assets/images/home/mockups/ifit/bot.svg"
+        }
+       ]
       },
       {
        "title": "Bridging Investors and Developers Seamlessly",
@@ -179,7 +213,17 @@
        "image": {
         "$media": "assets/images/home/mockups/tamluk/tamluk.webp"
        },
-       "theme": "light"
+       "theme": "light",
+       "bgColor": "#203847",
+       "layout": "tamluk",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/tamluk/top.png"
+        },
+        {
+         "$media": "assets/images/home/mockups/tamluk/bot.webp"
+        }
+       ]
       }
      ]
     },
@@ -220,7 +264,10 @@
         "$media": "assets/images/home/db.png"
        }
       }
-     ]
+     ],
+     "overlayVideo": {
+      "$media": "assets/videos/background-services-compreesed.mp4"
+     }
     },
     {
      "__component": "sections.key-services",
@@ -670,7 +717,13 @@
      "$media": "assets/images/og.webp"
     },
     "noIndex": false
-   }
+   },
+   "cookieTitle": "Your privacy matters to us",
+   "cookieText": "We use cookies to enhance site performance, personalize content, and deliver better user experiences.",
+   "cookieAgreement": "By clicking \"Accept\", you agree to the use of cookies as outlined in our",
+   "cookiePrivacyLabel": "Privacy Policy",
+   "cookieAccept": "Accept all",
+   "cookieDecline": "Decline"
   }
  },
  "ar": {
@@ -699,6 +752,7 @@
      "artwork": {
       "$media": "assets/images/home/hero.jpeg"
      },
+     "videoUrl": "https://oblpty7onohkakmy.public.blob.vercel-storage.com/ooof-2-CSjWASkxUgnvNxv3inDmO4qIyBXPzO.mp4",
      "stats": [
       {
        "value": "21M+",
@@ -817,7 +871,17 @@
        "image": {
         "$media": "assets/images/home/mockups/oman-oil/oil.webp"
        },
-       "theme": "brand"
+       "theme": "brand",
+       "bgColor": "#D4EFF9",
+       "layout": "oman-oil",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/oman-oil/oman-oil-back.webp"
+        },
+        {
+         "$media": "assets/images/home/mockups/oman-oil/oman-oil-front.svg"
+        }
+       ]
       },
       {
        "title": "حلول تمويلية ذكية للأفراد والشركات: تطبيق اليسر",
@@ -829,7 +893,17 @@
        "image": {
         "$media": "assets/images/home/mockups/alyusr/al-yusr.webp"
        },
-       "theme": "dark"
+       "theme": "dark",
+       "bgColor": "#F1F5F5",
+       "layout": "al-yusr",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/alyusr/top.svg"
+        },
+        {
+         "$media": "assets/images/home/mockups/alyusr/bot.svg"
+        }
+       ]
       },
       {
        "title": "صحة الفريق بأسلوب جديد: تجربة تفاعلية لصحة الموظفين في بنك مسقط",
@@ -841,7 +915,20 @@
        "image": {
         "$media": "assets/images/home/mockups/ifit/ifit.webp"
        },
-       "theme": "light"
+       "theme": "light",
+       "bgColor": "#FDEFF0",
+       "layout": "ifit",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/ifit/right.svg"
+        },
+        {
+         "$media": "assets/images/home/mockups/ifit/left.svg"
+        },
+        {
+         "$media": "assets/images/home/mockups/ifit/bot.svg"
+        }
+       ]
       },
       {
        "title": "تسهيل التواصل بين المستثمرين والمطورين",
@@ -853,7 +940,17 @@
        "image": {
         "$media": "assets/images/home/mockups/tamluk/tamluk.webp"
        },
-       "theme": "light"
+       "theme": "light",
+       "bgColor": "#203847",
+       "layout": "tamluk",
+       "layers": [
+        {
+         "$media": "assets/images/home/mockups/tamluk/top.png"
+        },
+        {
+         "$media": "assets/images/home/mockups/tamluk/bot.webp"
+        }
+       ]
       }
      ]
     },
@@ -894,7 +991,10 @@
         "$media": "assets/images/home/db.png"
        }
       }
-     ]
+     ],
+     "overlayVideo": {
+      "$media": "assets/videos/background-services-compreesed.mp4"
+     }
     },
     {
      "__component": "sections.key-services",
@@ -1344,7 +1444,13 @@
      "$media": "assets/images/og.webp"
     },
     "noIndex": false
-   }
+   },
+   "cookieTitle": "خصوصيتك مهمة بالنسبة لنا",
+   "cookieText": "نستخدم ملفات تعريف الارتباط لتحسين أداء الموقع وتخصيص المحتوى وتقديم تجارب مستخدم أفضل.",
+   "cookieAgreement": "بالنقر فوق \"قبول\"، فإنك توافق على استخدام ملفات تعريف الارتباط كما هو موضح في",
+   "cookiePrivacyLabel": "سياسة الخصوصية",
+   "cookieAccept": "قبول الكل",
+   "cookieDecline": "رفض"
   }
  }
 }

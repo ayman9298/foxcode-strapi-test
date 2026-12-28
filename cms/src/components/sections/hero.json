@@ -29,6 +29,10 @@
         "images"
       ]
     },
+    "videoUrl": {
+      "type": "string",
+      "description": "MP4 shown inside the logo shape (poster = artwork)"
+    },
     "stats": {
       "type": "component",
       "component": "elements.stat",
