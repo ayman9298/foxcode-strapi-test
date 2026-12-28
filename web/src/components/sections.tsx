@@ -49,8 +49,9 @@ function About({ s }: { s: AboutSection }) {
     <section className="mt-[172px] flex flex-col items-center justify-center gap-4 text-center md:mt-[140px] lg:mt-[95px]">
       {s.intro && <p className={`${container} mt-2.5 max-w-lg text-base text-primary-gray-900 md:text-body`}><RichText text={s.intro} hl="" /></p>}
       <MovingLine />
-      <div className="relative mt-16 w-full overflow-hidden pb-[63px] pt-[70px] md:pb-[100px] md:pt-[100px] lg:pb-[180px] lg:pt-[144px]" style={{ background: 'linear-gradient(151deg, #131F3C 42.66%, rgba(19,31,60,.7) 87.83%)' }}>
+      <div className="relative mt-16 w-full overflow-hidden pb-[63px] pt-[70px] md:pb-[100px] md:pt-[100px] lg:pb-[180px] lg:pt-[144px]">
         <CmsVideo media={s.backgroundVideo} className="absolute inset-0 z-0 h-full w-full object-cover" />
+        <div aria-hidden className="absolute inset-0 z-0" style={{ background: 'linear-gradient(151deg, #131F3C 42.66%, rgba(19,31,60,.7) 87.83%)' }} />
         <div className={`${container} relative flex flex-col items-center`}>
           <Reveal><h2 className="text-center text-3xl font-bold text-white md:text-h2 lg:leading-[48px]"><RichText text={s.title} hl="text-[#BCCFFF]" /></h2></Reveal>
           {s.paragraph && <Reveal delay={0.1}><p className="mt-4 max-w-xl text-center text-body text-white">{s.paragraph}</p></Reveal>}
@@ -114,7 +115,8 @@ function KeyServices({ s }: { s: KeyServicesSection }) {
 function Solutions({ s }: { s: SolutionsSection }) {
   return (
     <section className="relative mt-[100px] w-full overflow-hidden bg-[#19243F] pb-[86px] pt-[54px] md:mt-[135px] lg:mt-[289px] lg:pt-[104px]">
-      <CmsVideo media={s.backgroundVideo} className="absolute inset-0 h-full w-full object-cover opacity-60" />
+      <CmsVideo media={s.backgroundVideo} className="absolute inset-0 z-0 h-full w-full object-cover" />
+      <div aria-hidden className="absolute inset-0 z-0 bg-gradient-to-b from-[#19243F]/90 to-[#19243F]" />
       <div className={`${container} relative z-10`}>
         <div className="text-start md:w-[70ch]">
           <p className="text-base font-medium leading-normal text-white/90 md:text-lg lg:leading-6"><RichText text={s.title} hl="" /></p>

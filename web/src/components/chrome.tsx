@@ -31,8 +31,12 @@ export function Header({ g, locale }: { g: GlobalSettings; locale: Locale }) {
 export function Footer({ g }: { g: GlobalSettings }) {
   return (
     <footer className="relative overflow-hidden bg-primary-brand-dark pt-14 text-white">
-      <CmsVideo media={g.footerVideo} className="absolute inset-0 h-full w-full object-cover opacity-30" />
-      <div className="container relative mx-auto max-sm:px-5">
+      <CmsVideo media={g.footerVideo} className="absolute inset-0 h-full w-full object-cover" />
+      <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(155deg, rgba(17,29,56,.89) 23.11%, #101B34 83.89%)' }} />
+      <div aria-hidden className="absolute right-0 top-0 h-full w-full opacity-10">
+        <div className="absolute right-[-10%] top-[20%] h-[70%] w-[70%] rounded-full bg-blue-500 blur-[100px]" />
+      </div>
+      <div className="container relative z-10 mx-auto max-sm:px-5">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div>
             <h2 className="text-4xl font-bold">{g.footerCtaTitle}</h2>
