@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_process_phase",
+  "info": {
+    "displayName": "Process phase",
+    "icon": "layer"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "steps": {
+      "type": "text",
+      "description": "One item per line.",
+      "required": true
+    }
+  }
+}

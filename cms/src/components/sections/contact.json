@@ -1,0 +1,73 @@
+{
+  "collectionName": "components_sections_contact",
+  "info": {
+    "displayName": "Contact form",
+    "icon": "envelop"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "deckTitle": {
+      "type": "string"
+    },
+    "deckHighlight": {
+      "type": "string"
+    },
+    "deckLabel": {
+      "type": "string"
+    },
+    "deckUrl": {
+      "type": "string"
+    },
+    "nameLabel": {
+      "type": "string"
+    },
+    "companyLabel": {
+      "type": "string"
+    },
+    "emailLabel": {
+      "type": "string"
+    },
+    "phoneLabel": {
+      "type": "string"
+    },
+    "descriptionLabel": {
+      "type": "string"
+    },
+    "budgetLabel": {
+      "type": "string"
+    },
+    "budgetOptions": {
+      "type": "text",
+      "description": "One item per line."
+    },
+    "submitLabel": {
+      "type": "string"
+    },
+    "successMessage": {
+      "type": "string"
+    },
+    "bookCallText": {
+      "type": "string"
+    },
+    "bookCallLinkLabel": {
+      "type": "string"
+    },
+    "bookCallUrl": {
+      "type": "string"
+    },
+    "avatars": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

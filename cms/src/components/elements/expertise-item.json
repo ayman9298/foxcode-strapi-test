@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_elements_expertise_item",
+  "info": {
+    "displayName": "Expertise item",
+    "icon": "puzzle"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "text": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "bullets": {
+      "type": "text",
+      "description": "One item per line."
+    }
+  }
+}

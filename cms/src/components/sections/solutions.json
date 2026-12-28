@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_sections_solutions",
+  "info": {
+    "displayName": "Solutions (dark)",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "description": "Use *text* for brand-coloured highlight, **text** for bold, new line for a line break.",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text"
+    },
+    "items": {
+      "type": "component",
+      "component": "elements.card",
+      "repeatable": true
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    },
+    "backgroundVideo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_service_card",
+  "info": {
+    "displayName": "Service card",
+    "icon": "cube"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "description": "Use *text* for brand-coloured highlight, **text** for bold, new line for a line break.",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

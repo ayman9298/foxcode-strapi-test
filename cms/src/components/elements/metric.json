@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_elements_metric",
+  "info": {
+    "displayName": "Metric",
+    "icon": "chartBubble"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "integer",
+      "required": true
+    },
+    "symbol": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

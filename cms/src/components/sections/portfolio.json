@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_sections_portfolio",
+  "info": {
+    "displayName": "Portfolio",
+    "icon": "briefcase"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "description": "Use *text* for brand-coloured highlight, **text** for bold, new line for a line break.",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text"
+    },
+    "projects": {
+      "type": "component",
+      "component": "elements.project",
+      "repeatable": true
+    }
+  }
+}

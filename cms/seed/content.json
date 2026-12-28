@@ -1,0 +1,1350 @@
+{
+ "en": {
+  "home": {
+   "seo": {
+    "metaTitle": "Foxcode - Oman&#x27;s Premier Digital Startup",
+    "metaDescription": "Foxcode is Oman&#x27;s premier digital startup, delivering cutting-edge solutions for a diverse range of high-profile clients. Specializing in innovative digital strategies, we hel",
+    "keywords": "digital startup,Oman,digital solutions,web development,digital strategies,business solutions",
+    "ogImage": {
+     "$media": "assets/images/og.webp"
+    },
+    "noIndex": false
+   },
+   "sections": [
+    {
+     "__component": "sections.hero",
+     "title": "Building *User-Centric*\nDigital Solutions.",
+     "paragraph": "We build digital experiences that deliver measurable impact through UX strategy, scalable technology, and purposeful design. We help ambitious brands innovate, grow, and lead through digital transformation.",
+     "cta": {
+      "label": "🚀 Book 30m session",
+      "url": "https://calendly.com/foxcode-labs/30min",
+      "openInNewTab": true,
+      "variant": "primary"
+     },
+     "ctaHoverText": "We get booked fast🔥, contact us now",
+     "artwork": {
+      "$media": "assets/images/home/hero.jpeg"
+     },
+     "stats": [
+      {
+       "value": "21M+",
+       "label": "Traffic generated"
+      },
+      {
+       "value": "$3bn+",
+       "label": "Combined client revenue"
+      }
+     ],
+     "logos": [
+      {
+       "$media": "assets/images/companies/bank-muskat.svg"
+      },
+      {
+       "$media": "assets/images/companies/ministry-of-finance.png"
+      },
+      {
+       "$media": "assets/images/companies/world-health.svg"
+      }
+     ]
+    },
+    {
+     "__component": "sections.about",
+     "intro": "**Shaping the Digital Standard.** We craft human-centered platforms — not just to solve today’s needs, but to scale, evolve, and lead tomorrow.",
+     "title": "Redefining the *Digital Experience*",
+     "paragraph": "Every session, click, and success story starts with systems built for measurable impact. At Foxcode, we infuse life into every interaction — designing platforms that drive engagement, unlock growth, and deliver long-term digital value across industries and borders.",
+     "avatars": [
+      {
+       "$media": "assets/images/home/stats/img-circle-01.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-02.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-03.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-04.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-05.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-06.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-07.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-08.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-09.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-10.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-11.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-12.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-13.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-14.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-15.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-16.png"
+      }
+     ],
+     "backgroundVideo": {
+      "$media": "assets/videos/stats2.webm"
+     },
+     "stats": [
+      {
+       "value": "+1.7m",
+       "label": "Digital products users"
+      },
+      {
+       "value": "+1.3m",
+       "label": "Combined app downloads"
+      },
+      {
+       "value": "+100",
+       "label": "Success partners"
+      },
+      {
+       "value": "+60",
+       "label": "Projects"
+      },
+      {
+       "value": "+14",
+       "label": "Industries served"
+      }
+     ]
+    },
+    {
+     "__component": "sections.portfolio",
+     "title": "Featured digital\nProducts projects",
+     "paragraph": "Our portfolio includes a diverse range of digital products built to support growth and digital transformation — from B2B platforms to B2C apps, and digital solutions across multiple sectors.",
+     "projects": [
+      {
+       "title": "Fuel, Play, and Earn: A Smart E-Wallet for Everyday Use",
+       "description": "A gamified mobile e-wallet used at 260+ fueling stations. Users can top-up, play games, find stations, send credit, earn points, level up, and unlock exclusive rewards.",
+       "tags": "Mobile App\nUI/UX Design\nDevelopment",
+       "clientLogo": {
+        "$media": "assets/images/companies/oman-oil.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/oman-oil/oil.webp"
+       },
+       "theme": "brand"
+      },
+      {
+       "title": "Finance Simplified :Al Yusr financing & leasing mobile application",
+       "description": "A fast, intuitive financing platform built for both individuals and businesses. This mobile app simplifies loan and leasing requests through automated workflows, real-time decisions, and personalized interfaces. positioning Al Yusr as a leading player in fintech innovation.",
+       "tags": "Mobile App\nUI/UX Design",
+       "clientLogo": {
+        "$media": "assets/images/companies/alyusr.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/alyusr/al-yusr.webp"
+       },
+       "theme": "dark"
+      },
+      {
+       "title": "Team Wellness, Reinvented: A Gamified Health Experience for Bank Muscat Employees",
+       "description": "A well-being app designed to energize the workplace through friendly team challenges and reward-driven engagement. Built to promote a healthy, connected, and motivated workforce.",
+       "tags": "Mobile App\nUI/UX Design",
+       "clientLogo": {
+        "$media": "assets/images/companies/bank-muskat-colored.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/ifit/ifit.webp"
+       },
+       "theme": "light"
+      },
+      {
+       "title": "Bridging Investors and Developers Seamlessly",
+       "description": "Tamluk is a digital crowdfunding platform that makes real estate investment accessible to everyone. It connects individual investors with developers looking to fund high-potential real estate projects. With a secure and intuitive interface, users can browse available opportunities, invest with ease, and monitor progress in real time.",
+       "tags": "Website\nUI/UX Design\nDevelopment",
+       "clientLogo": {
+        "$media": "assets/images/companies/tamluk.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/tamluk/tamluk.webp"
+       },
+       "theme": "light"
+      }
+     ]
+    },
+    {
+     "__component": "sections.expertise",
+     "title": "Our Expertise Areas",
+     "paragraph": "Solving business and product challenges through research-driven strategy, user-centered design, and scalable technology.",
+     "items": [
+      {
+       "title": "Research Strategy",
+       "text": "Strategic groundwork built on validated insights to define value propositions, user needs, and roadmap direction.",
+       "bullets": "user research and testing\nUX & UI Foundations\nUX Monetization Strategy\nInformation Architecture",
+       "icon": {
+        "$media": "assets/images/home/folder.png"
+       }
+      },
+      {
+       "title": "Experience Design",
+       "text": "Comprehensive design systems and interactive workflows crafted to deliver intuitive, high-impact user experiences across platforms and touchpoints.",
+       "bullets": "Wireframing & Prototyping\nUX & UI Design\nDesign Systems Development\nUX Auditing & Evaluation\nGamification UX strategy\nAR, XR Interface Design\nAccessibility & Inclusive Design",
+       "icon": {
+        "$media": "assets/images/home/ruler.png"
+       }
+      },
+      {
+       "title": "Software Engineering",
+       "text": "Enterprise-grade web and mobile platforms engineered for performance, scale, and system-level integration.",
+       "bullets": "Frontend & Backend Development\nAPI Integration & Microservices\nCloud-Native Architecture\nCI/CD & DevOps Automation\nMobile App Development\nAI & ML Systems Integration\nThird-Party Systems Integration\nPerformance Optimization & Scalability Engineering",
+       "icon": {
+        "$media": "assets/images/home/pc.png"
+       }
+      },
+      {
+       "title": "Scale & Support",
+       "text": "Ongoing optimization, infrastructure, and technical support to ensure products scale with stability, speed, and confidence.",
+       "bullets": "Cloud Infrastructure & Hosting\nSLA-Based Maintenance\nMonitoring & Performance Optimization\nTesting & QA Automation\nUX Analytics & Continuous Optimization\nSecurity & Compliance Management",
+       "icon": {
+        "$media": "assets/images/home/db.png"
+       }
+      }
+     ]
+    },
+    {
+     "__component": "sections.key-services",
+     "title": "Key\n*services*",
+     "items": [
+      {
+       "text": "Raise user engagement Through **UX Auditing & Design**",
+       "image": {
+        "$media": "assets/images/home/ux-background.png"
+       }
+      },
+      {
+       "text": "Develope Enterprise Web Solution or website",
+       "image": {
+        "$media": "assets/images/home/develop-background.png"
+       }
+      },
+      {
+       "text": "Build an ** MVP ** or full cycle Digital Product / App",
+       "image": {
+        "$media": "assets/images/home/mvp-background.png"
+       }
+      },
+      {
+       "text": "**Take over ** your Existing solutions & provide extend support"
+      }
+     ],
+     "video": {
+      "$media": "assets/videos/support-video.mp4"
+     }
+    },
+    {
+     "__component": "sections.solutions",
+     "title": "Building Impactful Digital\nProducts Across Industries",
+     "paragraph": "Our deep industry knowledge in digital product design and development empowers us to identify the right challenges, craft effective solutions, and deliver products built for maximum ROI.",
+     "items": [
+      {
+       "title": "🔥 Web 3.0",
+       "text": "We help enterprises strengthen their position with Web3 technologies and support startups in launching standout decentralized products."
+      },
+      {
+       "title": "FinTech",
+       "text": "We design innovative financial platforms that improve key business metrics by prioritizing usability, trust, and end-user experience."
+      },
+      {
+       "title": "E-Commerce",
+       "text": "We partner with leading brands to design and develop e-commerce platforms optimized for global standards and high conversion performance."
+      },
+      {
+       "title": "Booking Solutions",
+       "text": "Scalable,robust, and customizable booking portals built for diverse sectors — enhancing the user journey, simplifying reservations, and driving satisfaction."
+      },
+      {
+       "title": "🤖 AI & ML",
+       "text": "We engineer scalable, high-performance architectures for AI and ML products — creating distinct advantages that set digital platforms apart. Our expertise ensures optimized model performance with fewer iterations."
+      },
+      {
+       "title": "Process automation",
+       "text": "Delivering advanced automation systems that increase operational efficiency, reduce errors, and accelerate workflows across departments."
+      }
+     ],
+     "cta": {
+      "label": "🚀 Book 30m session",
+      "url": "https://calendly.com/foxcode-labs/30min",
+      "openInNewTab": true,
+      "variant": "primary"
+     },
+     "backgroundVideo": {
+      "$media": "assets/videos/featured-2.webm"
+     }
+    },
+    {
+     "__component": "sections.process",
+     "title": "Digital Products\nAgile process",
+     "paragraph": "Our rapid agile process ensures the swift development of digital products from inception to completion. Through a comprehensive full-cycle project flow, we deliver high-quality solutions efficiently, adapting to changing needs and maximizing project success.",
+     "phases": [
+      {
+       "title": "Product Strategy",
+       "steps": "Idea Validation\nMarket Research\nProduct Positioning\nFunctional Documentation"
+      },
+      {
+       "title": "UX Design",
+       "steps": "Ux Research\nUser Flows\nPrototyping"
+      },
+      {
+       "title": "UI Design",
+       "steps": "Moodboards\nVisual Design\nHand-Off"
+      },
+      {
+       "title": "Development",
+       "steps": "System Architecture\nFront-End Dev\nBackend Dev\nQA\nLaunch"
+      }
+     ],
+     "metrics": [
+      {
+       "value": 5,
+       "symbol": "X",
+       "label": "Faster Solutions"
+      },
+      {
+       "value": 30,
+       "symbol": "%",
+       "label": "Better Optimization"
+      },
+      {
+       "value": 3,
+       "symbol": "X",
+       "label": "Faster To Market"
+      }
+     ]
+    },
+    {
+     "__component": "sections.feature-split",
+     "variant": "phone",
+     "title": "*Elevating digital\nUser* experiences",
+     "content": "Exceptional product strategy and high-impact UI/UX design form the foundation of every unforgettable digital experience. At Foxcode, we combine research-driven UX, thoughtful interface design, and strategic foresight to craft products that feel intuitive, look stunning, and perform flawlessly. \n\nOur teams excel at transforming complex concepts into clean, purposeful experiences that resonate with users and support business objectives. From first tap to final conversion, we design digital products that people trust — and that brands grow with.",
+     "cta": {
+      "label": "🚀 Book 30m session",
+      "url": "https://calendly.com/foxcode-labs/30min",
+      "openInNewTab": true,
+      "variant": "primary"
+     },
+     "tags": "User centric Design\nIntuitive\nAccessible",
+     "image": {
+      "$media": "assets/images/home/iphone.png"
+     },
+     "video": {
+      "$media": "assets/videos/iphone-video.webm"
+     }
+    },
+    {
+     "__component": "sections.feature-split",
+     "variant": "globe",
+     "title": "*Future-proof*\nSolutions",
+     "content": "At Foxcode, we design and build scalable digital platforms engineered for long-term growth. From launching new products to modernizing legacy systems, our solutions are tailored to meet evolving business needs and rising user expectations. \n\n With deep cross-industry expertise and a strong focus on adaptability, we architect future-ready systems that integrate the latest technologies without compromising on speed, security, or sustainability.",
+     "logos": [
+      {
+       "$media": "assets/images/companies/oracle.svg"
+      },
+      {
+       "$media": "assets/images/companies/google.svg"
+      },
+      {
+       "$media": "assets/images/companies/aws.svg"
+      },
+      {
+       "$media": "assets/images/companies/microsoft.svg"
+      }
+     ],
+     "video": {
+      "$media": "assets/videos/earth_low.mp4"
+     }
+    },
+    {
+     "__component": "sections.industries",
+     "title": "Industries We Empower\nThrough Digital Innovation",
+     "paragraph": "We transform digital experiences and build powerful products across industries, delivering specialised UI/UX consulting and product development solutions that drive engagement, efficiency, and growth for B2B companies, corporations, startups, and beyond.",
+     "items": [
+      {
+       "title": "Enterprise & Gov",
+       "description": "Scalable platforms, workflow automation, and citizen-facing experiences built to last.",
+       "image": {
+        "$media": "assets/images/home/industries/industries.png"
+       }
+      },
+      {
+       "title": "Emerging Tech Ventures",
+       "description": "Supporting product-led startups with UX strategy and lean MVP development.",
+       "image": {
+        "$media": "assets/images/home/industries/ventures.png"
+       }
+      },
+      {
+       "title": "Fintech",
+       "description": "Secure, user-first platforms for finance, lending, payments, and digital onboarding.",
+       "image": {
+        "$media": "assets/images/home/industries/fintech.png"
+       }
+      },
+      {
+       "title": "Tourism & Experience Providers",
+       "description": "Booking systems, mobile experiences, and digital identities tailored for travel and hospitality.",
+       "image": {
+        "$media": "assets/images/home/industries/tourism.png"
+       }
+      },
+      {
+       "title": "Education & EdTech",
+       "description": "Engaging learning tools and platforms built for institutions, initiatives, and learners.",
+       "image": {
+        "$media": "assets/images/home/industries/education.png"
+       }
+      },
+      {
+       "title": "NGOs",
+       "description": "Human-centered design that supports impact, fundraising, and program delivery.",
+       "image": {
+        "$media": "assets/images/home/industries/ngo.png"
+       }
+      },
+      {
+       "title": "Transportation & Logistics",
+       "description": "Operational dashboards, tracking systems, and mobile apps that keep things moving.",
+       "image": {
+        "$media": "assets/images/home/industries/transportation.png"
+       }
+      },
+      {
+       "title": "Healthcare tech",
+       "description": "Digital solutions for patient management, smart booking, and service accessibility - enhancing operational efficiency and care experiences.",
+       "image": {
+        "$media": "assets/images/home/industries/health.png"
+       }
+      }
+     ],
+     "note": "**Don’t see your industry? ** This list is not comprehensive. Contact us to learn more and learn about our experience with your industry.",
+     "cta": {
+      "label": "Contact Us",
+      "url": "/en/contact",
+      "openInNewTab": false,
+      "variant": "secondary"
+     }
+    },
+    {
+     "__component": "sections.clients",
+     "title": "*Adding Value*\nTo Exceptional Clients",
+     "cards": [
+      {
+       "name": "oman-oil",
+       "logo": {
+        "$media": "assets/images/home/logos/oman-oil.svg"
+       },
+       "description": "We collaborated with Oman Oil, a leading fuel and lubricant distributor in Oman, to revamp their e-wallet app, enhancing user experience, introducing new features, and optimizing system integrations to support their digital growth.",
+       "badges": "fueling\nRewarding"
+      },
+      {
+       "name": "bank-muskat",
+       "logo": {
+        "$media": "assets/images/home/logos/bank-muskat.svg"
+       },
+       "description": "Bank Muscat is one of Oman’s leading financial institutions. Our work with the bank included designing a gamified wellness app to promote employee health and a cardless ATM withdrawal experience through a secure, mobile-based system.",
+       "badges": "Banking"
+      },
+      {
+       "name": "elyusr",
+       "logo": {
+        "$media": "assets/images/home/logos/elyusr.svg"
+       },
+       "description": "We collaborated with Al Yusr, a prominent financing and leasing company, to enhance their digital experience. Our work included designing a user-friendly mobile app and in-branch kiosk that automate key services, reduce friction in financial processes, and improve overall customer satisfaction.",
+       "badges": "Finance\nLeasing"
+      },
+      {
+       "name": "tamluk",
+       "logo": {
+        "$media": "assets/images/home/logos/tamluk.svg"
+       },
+       "description": "Tamaluk is a real estate crowdfunding platform connecting investors with developers. We partnered with them to define the MVP, design the UI/UX, and deliver a full end-to-end platform focused on security, trust, and community growth.",
+       "badges": "crowdfunding\ninvesting"
+      },
+      {
+       "name": "expo",
+       "logo": {
+        "$media": "assets/images/home/logos/expo.svg"
+       },
+       "description": "We developed an official, interactive website to represent the Sultanate of Oman at Dubai Expo 2020. The site combined an elegant, easy-to-use interface with immersive content, showcasing Oman’s rich culture and innovations through a seamless and engaging experience.",
+       "badges": "Website\nCulture"
+      },
+      {
+       "name": "who",
+       "logo": {
+        "$media": "assets/images/home/logos/who.svg"
+       },
+       "description": "We partnered with the WHO and the Ministry of Health to design and develop a digital platform for the Promoting Health in Schools Initiative. The platform enables schools to register, compete, and track their progress, fostering healthy habits and encouraging a culture of positive competition across Oman’s educational sector.",
+       "badges": "Education\nHealth"
+      },
+      {
+       "name": "intajee",
+       "logo": {
+        "$media": "assets/images/home/logos/intajee.svg"
+       },
+       "description": "We collaborated with OMRAN to design and develop a digital marketplace aimed at boosting In-Country Value (ICV) by connecting Omani suppliers, SMEs, and Riyada cardholders with business opportunities. The platform empowers local sourcing and was built to serve OMRAN Group and partners initially, with a sustainable model to scale across Oman’s tourism and hospitality industry.",
+       "badges": "Tourism\nHospitality"
+      },
+      {
+       "name": "omran",
+       "logo": {
+        "$media": "assets/images/home/logos/omran.svg"
+       },
+       "description": "OMRAN is a Government-owned company focused on driving growth in Oman’s tourism sector. We collaborated with OMRAN to enhance their platform’s performance through improved speed, security, and overall functionality. Additionally, we redesigned the platform’s UI/UX to enhance both the user interface and the user experience.",
+       "badges": "Tourism\nHospitality"
+      },
+      {
+       "name": "urban",
+       "logo": {
+        "$media": "assets/images/home/logos/urban.svg"
+       },
+       "description": "Designed and developed a digital mobile app to enhance the workshop booking experience for event guests. The app streamlines the booking process and provides better control over attendee management, ensuring a seamless and user-friendly interaction for visitors.",
+       "badges": "Events\nBooking"
+      },
+      {
+       "name": "mowasalat",
+       "logo": {
+        "$media": "assets/images/home/logos/mowasalat.svg"
+       },
+       "description": "We collaborated with Mwasalat, Oman’s largest public bus operator, to design a user-friendly mobile app that simplifies station exploration, bus tracking, and ticket information access.",
+       "badges": "Transportation"
+      },
+      {
+       "name": "adventures",
+       "logo": {
+        "$media": "assets/images/home/logos/adventures.svg"
+       },
+       "description": "We partnered with Oman Adventures — the home of thrilling experiences like the world’s longest zipline over water and rich cultural adventures in the Sultanate of Oman — to design, develop, and maintain their website, creating an engaging digital gateway to their unique offerings",
+       "badges": "Tourism\nAdventures"
+      },
+      {
+       "name": "alrahma",
+       "logo": {
+        "$media": "assets/images/home/logos/alrahma.svg"
+       },
+       "description": "We supported Al Rahma Association — a charitable organization dedicated to helping less fortunate families across Oman — by designing and developing the platform for their major fundraising campaign, \"ريالكم مليون\". The digital platform was built to engage the community and drive donations toward building the largest sustainable charitable center for the association.",
+       "badges": "Charity\nDonation"
+      }
+     ]
+    },
+    {
+     "__component": "sections.faq",
+     "title": "Frequently asked *Questions*",
+     "items": [
+      {
+       "question": "How do you combine UX design with technology to deliver better digital products?",
+       "answer": "We approach product development through an integrated model where user experience and technology strategy move in parallel. By aligning human-centered design with scalable architecture, we ensure each solution is not only usable — but meaningful, efficient, and aligned with your business goals. It’s a model that consistently delivers products people adopt, and organizations grow with."
+      },
+      {
+       "question": "What quality assurance processes do you follow during and after development?",
+       "answer": "Our QA framework is embedded into every development phase — from code reviews and automated testing to usability validation and stress testing. What sets us apart is our alignment between technical quality and business expectations. We don’t just verify functionality — we assure reliability, performance, and long-term maintainability."
+      },
+      {
+       "question": "How do you ensure software security and compliance with data protection standards?",
+       "answer": "We follow a proactive security-by-design approach, applying best practices in encryption, API security, and infrastructure hardening. Our processes are aligned with industry compliance standards such as GDPR and ISO, ensuring sensitive data is handled with full accountability — whether for public entities, regulated industries, or internal platforms."
+      },
+      {
+       "question": "Can you integrate with our current systems and add new features?",
+       "answer": "Yes — our team is experienced in working with both legacy and modern systems. We ensure new components are integrated seamlessly, with minimal disruption, and always designed for interoperability. Whether through custom APIs, microservices, or staged rollouts, our focus is on delivering added value within your current ecosystem."
+      },
+      {
+       "question": "Do you offer post-launch support, maintenance, and performance optimization?",
+       "answer": "Absolutely. Our engagement doesn’t stop at launch. we provide structured post-delivery support that includes SLA-based maintenance, performance tracking, proactive enhancements, and continuous optimization. We treat support not as a handoff, but as an ongoing strategic partnership."
+      },
+      {
+       "question": "I only have a rough idea — can you help define the roadmap and MVP strategy?",
+       "answer": "Yes. We regularly work with organizations at the ideation stage. Through structured discovery sessions, stakeholder alignment, and technical planning, we help define a clear MVP scope with the right technologies and roadmap. The goal is always to reduce uncertainty and move toward early, validated delivery."
+      }
+     ]
+    },
+    {
+     "__component": "sections.contact",
+     "title": "Have a project in mind? Let’s connect.",
+     "subtitle": "We’ll schedule a call to discuss the project. Following discovery sessions, we’ll proceed with a structured proposal and timeline.",
+     "deckTitle": "Want to learn more about Foxcode ?",
+     "deckHighlight": "Check our profile",
+     "deckLabel": "View our Company Deck",
+     "deckUrl": "https://drive.google.com/file/d/1D5Ba1RbgceschCG88sWR1cHMyXSWASTr/view",
+     "nameLabel": "Name",
+     "companyLabel": "Company Name",
+     "emailLabel": "Email",
+     "phoneLabel": "Phone Number",
+     "descriptionLabel": "Project description",
+     "budgetLabel": "Project budget",
+     "budgetOptions": "$10k - $30k\n$30k - $60k\n$60k - $200k\n$200k+",
+     "submitLabel": "Send Your Request",
+     "successMessage": "✅ Your request has been sent. We’ll get back to you within 24 hours!",
+     "bookCallText": "Not Interested in submitting the form?",
+     "bookCallLinkLabel": "Book A Call Directly",
+     "bookCallUrl": "https://calendly.com/foxcode-labs/30min",
+     "avatars": [
+      {
+       "$media": "assets/images/home/avatar1.png"
+      },
+      {
+       "$media": "assets/images/home/avatar2.png"
+      },
+      {
+       "$media": "assets/images/home/avatar3.png"
+      }
+     ]
+    }
+   ]
+  },
+  "global": {
+   "siteName": "Foxcode",
+   "logo": {
+    "$media": "assets/icons/logo/logo.svg"
+   },
+   "logoWhite": {
+    "$media": "assets/icons/logo/logo-white.svg"
+   },
+   "favicon": {
+    "$media": "icon.svg"
+   },
+   "contactLabel": "Contact us",
+   "bookingUrl": "https://calendly.com/foxcode-labs/30min",
+   "languageLabel": "Arabic",
+   "footerCtaTitle": "Let’s talk",
+   "footerCtaText": "Share your vision — we’ll help you shape the right digital strategy and define a clear, actionable roadmap.",
+   "footerCtaNote": "Expect a response from our team within 24 hours.",
+   "footerContactLabel": "Contact us",
+   "footerQuoteLabel": "Get free quotation",
+   "footerQuoteUrl": "https://tally.so/r/nWQ0zP",
+   "footerVideo": {
+    "$media": "assets/videos/footer2.webm"
+   },
+   "footerAbout": "A UX-driven digital partner building scalable products through strategy, design, and modern engineering.",
+   "careerTitle": "Career",
+   "careerText": "Looking for a job opportunity?",
+   "careerEmail": "jobs@foxcod.com",
+   "workTitle": "Work inquiries",
+   "workText": "Interested in working with us?",
+   "workEmail": "info@foxcod.com",
+   "phone": "+968 92896717",
+   "countries": "Oman\nUAE\nKSA\nQatar",
+   "copyright": "© 2026 Foxcode. All Rights Reserved",
+   "privacyLabel": "Privacy Policy",
+   "privacyUrl": "/en/privacy-policy",
+   "deckLabel": "Company Deck",
+   "deckMeta": "PDF · 20 mb",
+   "deckUrl": "https://drive.google.com/file/d/1D5Ba1RbgceschCG88sWR1cHMyXSWASTr/view",
+   "socialLinks": [
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/company/foxcode",
+     "openInNewTab": true,
+     "variant": "ghost"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com",
+     "openInNewTab": true,
+     "variant": "ghost"
+    }
+   ],
+   "defaultSeo": {
+    "metaTitle": "Foxcode - Oman&#x27;s Premier Digital Startup",
+    "metaDescription": "Foxcode is Oman&#x27;s premier digital startup, delivering cutting-edge solutions for a diverse range of high-profile clients. Specializing in innovative digital strategies, we hel",
+    "keywords": "digital startup,Oman,digital solutions,web development,digital strategies,business solutions",
+    "ogImage": {
+     "$media": "assets/images/og.webp"
+    },
+    "noIndex": false
+   }
+  }
+ },
+ "ar": {
+  "home": {
+   "seo": {
+    "metaTitle": "فوكس كود - الشركة الرقمية الأولى في عمان",
+    "metaDescription": "فوكس كود هي الشركة الرقمية الرائدة في عمان، تقدم حلولاً مبتكرة لمجموعة متنوعة من العملاء البارزين. نختص في استراتيجيات رقمية مبتكرة تساعد الشركات على الازدهار في العصر الرقمي. اكتش",
+    "keywords": "شركة رقمية,عمان,حلول رقمية,تطوير الويب,استراتيجيات رقمية,حلول الأعمال",
+    "ogImage": {
+     "$media": "assets/images/og.webp"
+    },
+    "noIndex": false
+   },
+   "sections": [
+    {
+     "__component": "sections.hero",
+     "title": "نبني حلولًا رقمية فعّالة\n*تُسرّع التحوّل الرقمي.*",
+     "paragraph": "نحوّل الأفكار إلى منتجات رقمية متكاملة، تعتمد على استراتيجية UX متكاملة، وهندسة تقنية مرنة، وتصميم يركّز على القيمة. نُمكّن العلامات الطموحة من الابتكار والنمو، ونساعدها على الريادة بثقة في العالم الرقمي.",
+     "cta": {
+      "label": "🚀 احجز جلسة استراتيجية مجانية",
+      "url": "https://calendly.com/foxcode-labs/30min",
+      "openInNewTab": true,
+      "variant": "primary"
+     },
+     "ctaHoverText": "🔥 تواصل معنا الان",
+     "artwork": {
+      "$media": "assets/images/home/hero.jpeg"
+     },
+     "stats": [
+      {
+       "value": "21M+",
+       "label": "زيارة رقمية تم تحقيقها"
+      },
+      {
+       "value": "$3bn+",
+       "label": "إيرادات العملاء الكلية"
+      }
+     ],
+     "logos": [
+      {
+       "$media": "assets/images/companies/bank-muskat.svg"
+      },
+      {
+       "$media": "assets/images/companies/ministry-of-finance.png"
+      },
+      {
+       "$media": "assets/images/companies/world-health.svg"
+      }
+     ]
+    },
+    {
+     "__component": "sections.about",
+     "intro": "**نرفع سقف الابتكار الرقمي** ،ونعيد صياغة المنتجات من خلال تجارب مستخدم ذكية، وحلول تقنية مرنة، مصمّمة للنمو وتعزيز كفاءة الأداء في الحلول والتطبيقات الرقمية",
+     "title": "نُحدث فرقًا في *التجارب الرقمية*",
+     "paragraph": "خلف كل تجربة رقمية فعّالة، نظام مدروس يُحدث أثرًا ملموسًا. في فوكس كود، نُطوّر حلولًا رقمية  تعزز تجربة المستخدم، ترسخ التحوّل الرقمي ، وتقدم قيمة مستدامة عبر مختلف القطاعات والأسواق.",
+     "avatars": [
+      {
+       "$media": "assets/images/home/stats/img-circle-01.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-02.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-03.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-04.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-05.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-06.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-07.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-08.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-09.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-10.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-11.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-12.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-13.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-14.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-15.png"
+      },
+      {
+       "$media": "assets/images/home/stats/img-circle-16.png"
+      }
+     ],
+     "backgroundVideo": {
+      "$media": "assets/videos/stats2.webm"
+     },
+     "stats": [
+      {
+       "value": "+1.7m",
+       "label": "مستخدمي المنتجات الرقمية"
+      },
+      {
+       "value": "+1.3m",
+       "label": "إجمالي تنزيلات التطبيقات"
+      },
+      {
+       "value": "+100",
+       "label": "شركاء النجاح"
+      },
+      {
+       "value": "+60",
+       "label": "مشروعًا ناجحًا"
+      },
+      {
+       "value": "+14",
+       "label": "الصناعات التي نخدمها"
+      }
+     ]
+    },
+    {
+     "__component": "sections.portfolio",
+     "title": "نماذج من\nمشاريعنا الرائدة",
+     "paragraph": "تضم محفظة أعمالنا مشاريع رقمية متنوعة نُفّذت لدعم النمو والتحول الرقمي في الشركات الناشئة والمؤسسات الكبرى. وتشمل هذه المشاريع حلولًا موجهة لقطاع الأعمال (B2B)، وتطبيقات مخصصة للمستهلكين (B2C)، إلى جانب منتجات رقمية في قطاعات متعددة.",
+     "projects": [
+      {
+       "title": "اشحن، العب، واكسب: محفظة إلكترونية ذكية لحياة يومية أكثر تفاعلاً",
+       "description": "تطبيق محفظة إلكترونية تفاعلي يُستخدم في أكثر من 260 محطة وقود، يمكّن المستخدم من الشحن، اللعب، تحويل الرصيد، كسب النقاط، وتفعيل مزايا حصرية ضمن تجربة مليئة بالحوافز.",
+       "tags": "تطبيق موبايل\nتصميم واجهة المستخدم وتجربة المستخدم\nتطوير",
+       "clientLogo": {
+        "$media": "assets/images/companies/oman-oil.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/oman-oil/oil.webp"
+       },
+       "theme": "brand"
+      },
+      {
+       "title": "حلول تمويلية ذكية للأفراد والشركات: تطبيق اليسر",
+       "description": "تطبيق تمويلي ذكي يخدم الأفراد والشركات، يوفّر تجربة سريعة وسلسة لتقديم طلبات التمويل والتأجير. يعتمد على إجراءات مؤتمتة وقرارات فورية وواجهات مخصصة، مما يعزز مكانة اليسر كشركة رائدة في مجال التقنية المالية (Fintech).",
+       "tags": "تطبيق موبايل\nتصميم واجهة المستخدم وتجربة المستخدم",
+       "clientLogo": {
+        "$media": "assets/images/companies/alyusr.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/alyusr/al-yusr.webp"
+       },
+       "theme": "dark"
+      },
+      {
+       "title": "صحة الفريق بأسلوب جديد: تجربة تفاعلية لصحة الموظفين في بنك مسقط",
+       "description": "تطبيق مصمّم لتحفيز بيئة العمل من خلال تحديات جماعية ودّية ومكافآت تفاعلية، يهدف إلى تعزيز نمط حياة صحي، وتواصل فعّال، وزيادة إنتاجية الموظفين.",
+       "tags": "تطبيق موبايل\nتصميم واجهة المستخدم وتجربة المستخدم",
+       "clientLogo": {
+        "$media": "assets/images/companies/bank-muskat-colored.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/ifit/ifit.webp"
+       },
+       "theme": "light"
+      },
+      {
+       "title": "تسهيل التواصل بين المستثمرين والمطورين",
+       "description": "تملوك هي منصة تمويل جماعي رقمية تجعل الاستثمار في العقارات متاحًا للجميع. تربط بين المستثمرين الأفراد والمطورين الذين يسعون لتمويل مشاريع عقارية ذات إمكانات عالية. مع واجهة آمنة وسهلة الاستخدام، يمكن للمستخدمين تصفح الفرص المتاحة، والاستثمار بسهولة، ومتابعة التقدم في الوقت الحقيقي.",
+       "tags": "موقع الويب\nتصميم واجهة المستخدم وتجربة المستخدم\nتطوير",
+       "clientLogo": {
+        "$media": "assets/images/companies/tamluk.svg"
+       },
+       "image": {
+        "$media": "assets/images/home/mockups/tamluk/tamluk.webp"
+       },
+       "theme": "light"
+      }
+     ]
+    },
+    {
+     "__component": "sections.expertise",
+     "title": "مجالات خبرتنا",
+     "paragraph": "نعالج تحديات الأعمال والمنتجات من خلال استراتيجيات مدروسة، وتصميم يركّز على المستخدم، وتقنيات تدعم النمو المستمر.",
+     "items": [
+      {
+       "title": "التحليل والتخطيط",
+       "text": "تأسيس توجّه واضح ومبني على أسس تحليلية لفهم السوق، وتحديد احتياجات المستخدم، ورسم خارطة طريق فعالة للمنتج.",
+       "bullets": "أبحاث وتجارب المستخدم\nهيكلة تجربة و واجهة المستخدم\nاستراتيجية تحقيق العائد من تجربة المستخدم\nهندسة المعلومات",
+       "icon": {
+        "$media": "assets/images/home/folder.png"
+       }
+      },
+      {
+       "title": "تصميم التجربة الرقمية (Experience Design)",
+       "text": "تصميم أنظمة وتجارب تفاعلية تهدف إلى تقديم واجهات سهلة الاستخدام وعالية التأثير تحقق أهداف المنتج التقني",
+       "bullets": "تصميم النماذج الأولية\nتصميم واجهة وتجربة المستخدم (UX/UI)\nتطوير أنظمة التصميم\nمراجعة وتقييم تجربة المستخدم\nاستراتيجيات التفاعل (Gamification)\nتصميم واجهات الواقع المعزز والافتراضي (AR/XR)\nتصميم يُسهّل تجربة أصحاب الهمم",
+       "icon": {
+        "$media": "assets/images/home/ruler.png"
+       }
+      },
+      {
+       "title": "هندسة البرمجيات",
+       "text": "منصات رقمية وتطبيقات ذكية بمستوى مؤسسي، مصمّمة لتحقيق أداء عالٍ، تدعم النمو المتسارع، وتتكامل بسلاسة على مستوى الأنظمة.",
+       "bullets": "تطوير الواجهات الأمامية والخلفية\nالربط المؤسسي التقني\nهندسة سحابية مرنة (Cloud-Native)\nأتمتة عمليات النشر (CI/CD) و DevOps\nتطوير تطبيقات الهواتف الذكية\nدمج أنظمة الذكاء الاصطناعي وتعلّم الآلة\nربط الأنظمة الخارجية\nهندسة الأداء والنمو الذكي للأنظمة",
+       "icon": {
+        "$media": "assets/images/home/pc.png"
+       }
+      },
+      {
+       "title": "دعم النمو والتشغيل",
+       "text": "تحسين مستمر، بنية تحتية مرنة، ودعم تقني شامل يضمن نمو و إستمرار عمل الحل التقني بكفاءة، واستقرار، وسرعة.",
+       "bullets": "الاستضافة والبنية التحتية السحابية\nالصيانة الدورية (SLA-Based)\nمتابعة وتحسين اداء الانظمة\nاختبار الجودة وأتمتة الفحص (QA)\nتحليل و متابعة أداء تجربة المستخدم\nإدارة الأمان والامتثال",
+       "icon": {
+        "$media": "assets/images/home/db.png"
+       }
+      }
+     ]
+    },
+    {
+     "__component": "sections.key-services",
+     "title": "خدماتنا\n*الرئيسية*",
+     "items": [
+      {
+       "text": "زيادة تفاعل المستخدمين من خلال تدقيق **وتصميم تجربة المستخدم**",
+       "image": {
+        "$media": "assets/images/home/ux-background.png"
+       }
+      },
+      {
+       "text": "تطوير حلول الويب المؤسسية أو موقع إلكتروني",
+       "image": {
+        "$media": "assets/images/home/develop-background.png"
+       }
+      },
+      {
+       "text": "بناء منتج أولي ** (MVP) **أو تطوير منتج رقمي متكامل",
+       "image": {
+        "$media": "assets/images/home/mvp-background.png"
+       }
+      },
+      {
+       "text": "**استلام وتطوير ** الحلول القائمة و توفير دعم تقني شامل"
+      }
+     ],
+     "video": {
+      "$media": "assets/videos/support-video.mp4"
+     }
+    },
+    {
+     "__component": "sections.solutions",
+     "title": "بناء منتجات رقمية مؤثرة\nعبر قطاعات متعددة",
+     "paragraph": " خبرتنا العميقة في تصميم وتطوير المنتجات الرقمية تمكّننا من تحديد التحديات الحقيقية، وصياغة حلول فعالة، وتسليم منتجات مصممة لتحقيق أقصى عائد على الاستثمار.",
+     "items": [
+      {
+       "title": "🔥 الويب 3.0",
+       "text": "نُساعد المؤسسات على تعزيز موقعها في السوق عبر تقنيات Web3، وندعم الشركات الناشئة في إطلاق منتجات لامركزية مميزة."
+      },
+      {
+       "title": "التقنية المالية (FinTech)",
+       "text": "نُصمم منصات مالية مبتكرة تركّز على سهولة الاستخدام، وتعزيز الثقة، وتحقيق مؤشرات أداء فعالة تلبي توقعات المستخدمين."
+      },
+      {
+       "title": "التجارة الإلكترونية",
+       "text": "نتعاون مع علامات تجارية رائدة لتصميم وتطوير منصات تجارة إلكترونية متقدمة، ترتكز على معايير عالمية وتجربة شراء موجهة لرفع معدلات استجابة العملاء و نسب المبيعات."
+      },
+      {
+       "title": "أنظمة الحجز (Booking Solutions)",
+       "text": "نُطوّر بوابات حجز مرنة، قوية، وقابلة للتخصيص تخدم مختلف القطاعات، وتُبسّط تجربة المستخدم، وتُعزز كفاءة الحجز ورضا العملاء."
+      },
+      {
+       "title": "🤖 الذكاء الاصطناعي وتعلُّم الآلة (AI & ML)",
+       "text": "نُطوّر أنظمة ذكية تعتمد على الذكاء الاصطناعي وتعلم الآلة، تساهم في جعل المنتجات الرقمية أكثر تميزًا وفعالية. نركّز على بناء حلول دقيقة وسريعة، تساعد في تحليل البيانات واتخاذ قرارات أفضل بأقل جهد ووقت."
+      },
+      {
+       "title": "أتمتة العمليات (Process Automation)",
+       "text": "حلول أتمتة متقدمة تُعزز الكفاءة التشغيلية، وتُقلّل من الأخطاء، وتُسرّع سير العمل داخل المؤسسات."
+      }
+     ],
+     "cta": {
+      "label": "🚀 احجز جلسة استراتيجية مجانية",
+      "url": "https://calendly.com/foxcode-labs/30min",
+      "openInNewTab": true,
+      "variant": "primary"
+     },
+     "backgroundVideo": {
+      "$media": "assets/videos/featured-2.webm"
+     }
+    },
+    {
+     "__component": "sections.process",
+     "title": "آلية التنفيذ المرنة لتسليم\nالمنتجات الرقمية",
+     "paragraph": "نُحوّل التصوّرات إلى منتجات رقمية متكاملة من خلال نهجنا السريع والمرن. بدءًا من التحقق الأولي وحتى الإطلاق، نتّبع إطار عمل شامل يضمن سرعة التنفيذ، جودة المخرجات، والمواءمة مع أهداف العميل المتغيّرة.",
+     "phases": [
+      {
+       "title": "استراتيجية المشروع التقني",
+       "steps": "تقييم صلاحية الفكرة التقنية\nدراسة السوق وتحليل المنافسين\nنشاء تحليل التنافسية\nإعداد الوثائق التشغيلية للنظام"
+      },
+      {
+       "title": "إنشاء تجربة المستخدم",
+       "steps": "بحث وتحليل تجربة المستخدم\nمسارات تفاعل المستخدم\nإنشاء النماذج التفاعلية"
+      },
+      {
+       "title": "تصميم واجهة المستخدم",
+       "steps": "إنشاء التصورات البصرية\nالتصميم النهائي\nالتسليم للتنفيذ التقني"
+      },
+      {
+       "title": "التطوير التقني",
+       "steps": "تخطيط هندسة النظام\nتطوير الواجهة الأمامية\nتطوير محرك النظام\nضمان الجودة (QA)\nالإطلاق"
+      }
+     ],
+     "metrics": [
+      {
+       "value": 5,
+       "symbol": "X",
+       "label": "حلول رقمية أسرع"
+      },
+      {
+       "value": 30,
+       "symbol": "%",
+       "label": "تحسين في الأداء العام للأنظمة"
+      },
+      {
+       "value": 3,
+       "symbol": "X",
+       "label": "إطلاق أسرع للسوق بثلاث اضعاف"
+      }
+     ]
+    },
+    {
+     "__component": "sections.feature-split",
+     "variant": "phone",
+     "title": "*نرتقي بتجربة\nالمستخدم* الرقمية",
+     "content": "نؤمن أن تجربة المستخدم عالية التأثير تبدأ من استراتيجية منتج قوية وتصميم UI/UX فعّال. هذه العناصر تشكّل الأساس لكل تجربة رقمية مميزة ولا تُنسى.\n\nفي Foxcode، نمزج بين فهم عميق لسلوك المستخدم، وتصميم واجهات مدروس، ورؤية استراتيجية تضمن أن تبدو المنتجات عصرية، سهلة الاستخدام، وتعمل بكفاءة عالية.\n\nفريق خبرائنا يتميّز بقدرته على تبسيط الأفكار المعقدة وتحويلها إلى تجارب رقمية وسلسة وعفوية، تصل بسهولة إلى المستخدم وتخدم أهداف المنتج التقني. بدأ من التفاعل الأول إلى لحظة انتهاء التجربة، تصمم المنتجات الرقمية لتبني الثقة وتساعد المؤسسات على النمو.",
+     "cta": {
+      "label": "🚀 احجز جلسة لمدة 30 دقيقة",
+      "url": "https://calendly.com/foxcode-labs/30min",
+      "openInNewTab": true,
+      "variant": "primary"
+     },
+     "tags": "المستخدم اولا\nبديهي\nسهل الاستخدام",
+     "image": {
+      "$media": "assets/images/home/iphone.png"
+     },
+     "video": {
+      "$media": "assets/videos/iphone-video.webm"
+     }
+    },
+    {
+     "__component": "sections.feature-split",
+     "variant": "globe",
+     "title": "*حلول رقمية*\nتواكب المستقبل",
+     "content": "في Foxcode، نقوم بتصميم وتطوير حلول رقمية قابلة للتوسّع، مهيّأة لدعم النمو المستدام على المدى الطويل. سواء كان الهدف هو إطلاق منتج تقني جديد أو تطوير الأنظمة الحالية، فإن حلولنا مصمّمة لتواكب احتياجات الأعمال المتغيّرة وتوقّعات المستخدمين المتزايدة. \n\n من خلال خبرتنا العميقة عبر مختلف القطاعات و تركيزنا المستمر على قابلية التكيّف، نبني أنظمة متقدمة تعتمد أحدث التقنيات دون التنازل عن السرعة أو الأمان أو الاستدامة.",
+     "logos": [
+      {
+       "$media": "assets/images/companies/oracle.svg"
+      },
+      {
+       "$media": "assets/images/companies/google.svg"
+      },
+      {
+       "$media": "assets/images/companies/aws.svg"
+      },
+      {
+       "$media": "assets/images/companies/microsoft.svg"
+      }
+     ],
+     "video": {
+      "$media": "assets/videos/earth_low.mp4"
+     }
+    },
+    {
+     "__component": "sections.industries",
+     "title": "لقطاعات التي نخدمها\nعبر الابتكار الرقمي",
+     "paragraph": "نُعيد تشكيل التجارب الرقمية ونبني حلولًا قوية عبر قطاعات متعددة، من خلال تقديم استشارات متخصصة في تصميم تجربة المستخدم (UI/UX) وحلول تطوير المنتجات الرقمية التي تعزز التفاعل، وتُحسّن الكفاءة، وتدفع بالنمو لدى الشركات B2B، والمؤسسات الكبرى، والشركات الناشئة, و غيرهم.",
+     "items": [
+      {
+       "title": "القطاع الحكومي والمؤسسات الكبرى",
+       "description": "منصات رقمية قابلة للتوسع، وأتمتة العمليات، وتجارب موجهة للمستفيدين تُصمّم لتدوم.",
+       "image": {
+        "$media": "assets/images/home/industries/industries.png"
+       }
+      },
+      {
+       "title": "الشركات و التقنيات الناشئة",
+       "description": "ندعم الفرق التي تقود المنتجات بتصميم تجربة مستخدم استراتيجية وبناء MVP بخطوات مرنة ومدروسة.",
+       "image": {
+        "$media": "assets/images/home/industries/ventures.png"
+       }
+      },
+      {
+       "title": "قطاع التقنية المالية (Fintech)",
+       "description": "منصات مالية آمنة تضع المستخدم في قلب التجربة، تشمل الإقراض، المدفوعات، والتسجيل الرقمي وغيرها من خدمات الأتمتة المالية الرقمية .",
+       "image": {
+        "$media": "assets/images/home/industries/fintech.png"
+       }
+      },
+      {
+       "title": "السياحة و مقدمي التجارب",
+       "description": "أنظمة حجز، تطبيقات تفاعلية، وحلول الادارة والتشغيل لتناسب احتياجات القطاع المتغيرة ضمن محيط متعدد الخدمات و الارتباطات الرقمية.",
+       "image": {
+        "$media": "assets/images/home/industries/tourism.png"
+       }
+      },
+      {
+       "title": "التعليم والتقنيات التعليمية",
+       "description": "منصات تعلم بديهية وأدوات رقمية مصممة المؤسسات  والمبادرات التعليمية لرفع كفاءة الناتج التعليمي من خلال حلول تنموية رقمية.",
+       "image": {
+        "$media": "assets/images/home/industries/education.png"
+       }
+      },
+      {
+       "title": "المنظمات غير الربحية",
+       "description": "حلول رقمية تتمركز حول الإنسان بهدف دعم التأثير المجتمعي، وجمع التبرعات، وتنفيذ البرامج التوعوية.",
+       "image": {
+        "$media": "assets/images/home/industries/ngo.png"
+       }
+      },
+      {
+       "title": "النقل والخدمات اللوجستية",
+       "description": "لوحات تحكم تشغيلية، أنظمة تتبع، وتطبيقات ذكية تُبقي العمليات في حركة مستمرة.",
+       "image": {
+        "$media": "assets/images/home/industries/transportation.png"
+       }
+      },
+      {
+       "title": "الرعاية الصحية",
+       "description": "نصمّم حلولًا رقمية تدعم مقدّمي خدمات الرعاية الصحية عبر منصات إدارة المرضى، أنظمة الحجز، وتطبيقات مخصّصة تسهّل الوصول، وتحسّن الكفاءة التشغيلية داخل المنظومة الصحية الرقمية",
+       "image": {
+        "$media": "assets/images/home/industries/health.png"
+       }
+      }
+     ],
+     "note": "**لا ترى قطاعك ضمن القائمة؟** هذه القائمة غير شاملة لكل القطاعات. تواصل معنا لمعرفة المزيد وللاطلاع على خبراتنا في مجالك.",
+     "cta": {
+      "label": "تواصل معنا",
+      "url": "/ar/contact",
+      "openInNewTab": false,
+      "variant": "secondary"
+     }
+    },
+    {
+     "__component": "sections.clients",
+     "title": "*موثوق بنا*\nمن قبل جهات رائدة",
+     "cards": [
+      {
+       "name": "oman-oil",
+       "logo": {
+        "$media": "assets/images/home/logos/oman-oil.svg"
+       },
+       "description": "تم التعاون مع شركة النفط العُمانية، الرائدة في توزيع الوقود وزيوت التشحيم في سلطنة عمان، لإعادة تصميم و تطوير تطبيق المحفظة الإلكترونية و خدمات الولاء لعملاء المؤسسة، مما حسّن تجربة المستخدم، وقدم ميزات جديدة، وطور تكاملات النظام لدعم نموهم الرقمي من خلال تحقيق أرقام غير مسبوقة.",
+       "badges": "الوقود\nالمكافآت"
+      },
+      {
+       "name": "bank-muskat",
+       "logo": {
+        "$media": "assets/images/home/logos/bank-muskat.svg"
+       },
+       "description": "يُعد بنك مسقط أحد أبرز المؤسسات المالية في سلطنة عمان. شمل تعاوننا مع البنك تصميم تطبيق صحي ترفيهي يعزز صحة الموظفين، بالإضافة إلى تجربة السحب من أجهزة الصراف الآلي بدون بطاقة من خلال نظام آمن قائم على الهاتف المحمول.",
+       "badges": "الخدمات المصرفية"
+      },
+      {
+       "name": "elyusr",
+       "logo": {
+        "$media": "assets/images/home/logos/elyusr.svg"
+       },
+       "description": "تعاونّا مع اليسر، من الشركات البارزة في مجال التمويل والتأجير في المملكة السعودية ، لتعزيز تجربتهم عملائهم الرقمية. شمل عملنا تصميم تطبيق جوال سهل الاستخدام وجهاز خدمة ذاتية في الفروع لأتمتة الخدمات الرئيسية، تقليل التعقيدات في العمليات المالية، وتحسين رضا العملاء.",
+       "badges": "التمويل\nالتأجير"
+      },
+      {
+       "name": "tamluk",
+       "logo": {
+        "$media": "assets/images/home/logos/tamluk.svg"
+       },
+       "description": "تعمل تملك كمنصة تمويل عقاري جماعي تربط بين المستثمرين والمطورين. شاركنا معهم في تحديد الحد الأدنى القابل للتطبيق (MVP)، تصميم واجهة وتجربة المستخدم، وتطوير منصة متكاملة تركز على الأمان، والثقة، وبساطة الاستخدام.",
+       "badges": "التمويل الجماعي\nالاستثمار"
+      },
+      {
+       "name": "expo",
+       "logo": {
+        "$media": "assets/images/home/logos/expo.svg"
+       },
+       "description": "قمنا بتطوير محتوى رقمي تفاعلي رسمي لتمثيل سلطنة عمان في معرض إكسبو دبي 2020. جمعت المنصة بين واجهة أنيقة وسهلة الاستخدام ومحتوى غامر، لعرض الثقافة العُمانية الغنية والابتكارات من خلال تجربة سلسة وجذابة.",
+       "badges": "الموقع الإلكتروني\nالثقافة"
+      },
+      {
+       "name": "who",
+       "logo": {
+        "$media": "assets/images/home/logos/who.svg"
+       },
+       "description": "تعاونّا مع منظمة الصحة العالمية ووزارة الصحة لتصميم وتطوير منصة رقمية لمبادرة تعزيز الصحة في المدارس. تمكّن المنصة المدارس من التسجيل، والمنافسة، ومتابعة تقدم مراكز المدارس، مما يعزز العادات الصحية ويشجع على ثقافة التنافس الإيجابي في قطاع التعليم في عمان.",
+       "badges": "التعليم\nالصحة"
+      },
+      {
+       "name": "intajee",
+       "logo": {
+        "$media": "assets/images/home/logos/intajee.svg"
+       },
+       "description": "تم العمل مع شركة عمران لتصميم وتطوير سوق رقمي يهدف إلى تعزيز القيمة المحلية المضافة من خلال ربط الموردين العمانيين، والشركات الصغيرة والمتوسطة، وحاملي بطاقة ريادة بفرص الأعمال. تم تصميم المنصة لخدمة مجموعة عمران وشركائها، مع نموذج مستدام للتوسع في قطاع السياحة والضيافة في المنطقة.",
+       "badges": "السياحة\nالضيافة"
+      },
+      {
+       "name": "omran",
+       "logo": {
+        "$media": "assets/images/home/logos/omran.svg"
+       },
+       "description": "شركة عمران هي شركة مملوكة للحكومة تركز على تعزيز النمو في قطاع السياحة العُماني. تم العمل معهم لتحسين أداء منصتهم من خلال تعزيز السرعة، والأمان، والوظائف العامة. كما قمنا بإعادة تصميم واجهة وتجربة المستخدم.",
+       "badges": "السياحة\nالضيافة"
+      },
+      {
+       "name": "urban",
+       "logo": {
+        "$media": "assets/images/home/logos/urban.svg"
+       },
+       "description": "قمنا بتصميم وتطوير تطبيق جوال رقمي لتحسين تجربة حجز الورش للضيوف خلال الفعاليات. يُبسط التطبيق عملية الحجز ويوفر تحكمًا أفضل في إدارة الحضور، لضمان تجربة سلسة وسهلة الاستخدام للزوار.",
+       "badges": "الفعاليات\nالحجوزات"
+      },
+      {
+       "name": "mowasalat",
+       "logo": {
+        "$media": "assets/images/home/logos/mowasalat.svg"
+       },
+       "description": "تعاونّا مع شركة مواصلات ، أكبر مشغل لحافلات النقل العام في سلطنة عمان، لتصميم تطبيق جوال سهل الاستخدام يُبسط استكشاف المحطات، وتتبع الحافلات، والحصول على معلومات التذاكر.",
+       "badges": "النقل"
+      },
+      {
+       "name": "adventures",
+       "logo": {
+        "$media": "assets/images/home/logos/adventures.svg"
+       },
+       "description": "تعاونّا مع عمان للمغامرات — وجهه التجارب الغير مسبوقة مثل أطول خط انزلاقي فوق الماء في العالم والمغامرات الثقافية الغنية في سلطنة عمان لتصميم وتطوير وصيانة موقعهم الإلكتروني، مما أنشأ بوابة رقمية جذابة لعرض عروض ترفيهية فريدة.",
+       "badges": "السياحة\nالمغامرات"
+      },
+      {
+       "name": "alrahma",
+       "logo": {
+        "$media": "assets/images/home/logos/alrahma.svg"
+       },
+       "description": "قمنا بدعم جمعية الرحمة، وهي جمعية خيرية مكرسة لمساعدة الأسر المحتاجة في جميع أنحاء عمان، من خلال تصميم وتطوير المنصة الخاصة بحملتهم الرئيسية لجمع التبرعات \"ريالكم مليون\". تم بناء المنصة الرقمية لتحفيز المجتمع وجمع التبرعات نحو بناء أكبر مركز خيري مستدام للجمعية.",
+       "badges": "الخيرية\nالتبرعات"
+      }
+     ]
+    },
+    {
+     "__component": "sections.faq",
+     "title": "*الأسئلة*\nالشائعة",
+     "items": [
+      {
+       "question": "كيف تدمجون بين تجربة المستخدم والتقنية لتقديم منتجات رقمية فعّالة؟",
+       "answer": "نحن نتبع نموذجًا متكاملًا يجمع بين التصميم المرتكز على المستخدم والتخطيط التقني منذ المراحل الأولى. نحرص على أن تكون الحلول سهلة الاستخدام من جهة، وفعّالة ومستقرة من جهة أخرى، بما يحقق أهداف المستخدم والمؤسسة معًا. هذه المنهجية تضمن منتجات يتفاعل معها الناس وتساهم في تحقيق النمو الفعلي."
+      },
+      {
+       "question": "ما هي آليات ضمان الجودة التي تتبعونها أثناء وبعد التطوير؟",
+       "answer": "نعتمد إطارًا شاملاً لضمان الجودة يشمل مراجعات الكود، الاختبارات المؤتمتة، التحقق من الأداء، وتجربة الاستخدام. الميزة الأساسية في أسلوبنا هي ربط الجودة التقنية بأهداف المشروع، بحيث لا نكتفي باختبار الوظائف فقط، بل نضمن الكفاءة والاستقرار وسهولة التطوير المستقبلي."
+      },
+      {
+       "question": "كيف تضمنون أمان البرمجيات والامتثال لمعايير حماية البيانات؟",
+       "answer": "نتبنى مبدأ “الأمان من خلال هندسة التصميم”، ونُطبق أفضل الممارسات في التشفير، وتأمين واجهات البرمجة، وحماية البنية التحتية. نلتزم والامتثال لمعايير عالمية مثل GDPR وISO، مما يضمن التعامل الآمن مع البيانات الحساسة سواء للمؤسسات العامة أو القطاعات الخاضعة للرقابة."
+      },
+      {
+       "question": "هل يمكنكم العمل على الأنظمة الحالية وتطوير ميزات جديدة؟",
+       "answer": "نعم، نمتلك خبرة واسعة في التعامل مع الأنظمة القائمة، سواء كانت تقليدية أو حديثة. نحرص على التكامل السلس من دون التأثير على العمليات الحالية، عبر واجهات برمجة مخصصة أو معماريات مرنة، مع التركيز على تقديم قيمة حقيقية داخل البيئة الرقمية الحالية."
+      },
+      {
+       "question": "هل تقدّمون دعمًا بعد الإطلاق، وصيانة وتحسينات مستمرة؟",
+       "answer": "كل تأكيد. علاقتنا لا تنتهي بالتسليم. نقدم خدمات دعم بعد الإطلاق تشمل الصيانة بناءً على (SLA)، تتبع الأداء، التحسينات التفاعلية، والمراجعات المستمرة لتجربة المستخدم. نحن نؤمن بأن الدعم المستمر هو شراكة استراتيجية، وليس مجرد مرحلة لاحقة."
+      },
+      {
+       "question": "لدينا فكرة غير مكتملة — هل يمكنكم المساعدة في تحديد خارطة الطريق والتقنيات المناسبة؟",
+       "answer": "نعم، نحن نعمل بشكل دائم مع شركاء في مرحلة الفكرة الأولية. عبر جلسات استكشاف منظمة، وتحديد نطاق المشروع، نساعدك على بلورة رؤية واضحة لمنتج أولي (MVP) مدروس تقنيًا وتجاريًا، مع خارطة طريق قابلة للتنفيذ تضمن نتائج ملموسة منذ البداية."
+      }
+     ]
+    },
+    {
+     "__component": "sections.contact",
+     "title": "هل تعمل على تطوير مشروع رقمي؟  دعنا نساعدك في اتخاذ الخطوة التالية.",
+     "subtitle": "سنقوم بجدولة مكالمة لمناقشة المشروع، ثم نعقد جلسات لتحديد الأهداف ونطاق العمل. بعد ذلك، نُقدّم عرضًا تفصيليًا يشمل مراحل التنفيذ والجدول الزمني.",
+     "deckTitle": "هل تريد معرفة المزيد عن Foxcode؟",
+     "deckHighlight": "اطّلع على ملفنا التعريفي.",
+     "deckLabel": "عرض ملف أعمال الشركة.",
+     "deckUrl": "https://drive.google.com/file/d/1D5Ba1RbgceschCG88sWR1cHMyXSWASTr/view",
+     "nameLabel": "الاسم",
+     "companyLabel": "اسم الشركة",
+     "emailLabel": "البريد الإلكتروني",
+     "phoneLabel": "رقم الهاتف",
+     "descriptionLabel": "وصف المشروع",
+     "budgetLabel": "ميزانية المشروع",
+     "budgetOptions": "$10k - $30k\n$30k - $60k\n$60k - $200k\n$200k+",
+     "submitLabel": "إرسال الطلب",
+     "successMessage": "✅ تم إرسال طلبك. سنعود إليك خلال 24 ساعة!",
+     "bookCallText": "لا تفضّل تعبئة النموذج؟",
+     "bookCallLinkLabel": "احجز مكالمة مباشرة",
+     "bookCallUrl": "https://calendly.com/foxcode-labs/30min",
+     "avatars": [
+      {
+       "$media": "assets/images/home/avatar1.png"
+      },
+      {
+       "$media": "assets/images/home/avatar2.png"
+      },
+      {
+       "$media": "assets/images/home/avatar3.png"
+      }
+     ]
+    }
+   ]
+  },
+  "global": {
+   "siteName": "فوكس كود",
+   "logo": {
+    "$media": "assets/icons/logo/logo.svg"
+   },
+   "logoWhite": {
+    "$media": "assets/icons/logo/logo-white.svg"
+   },
+   "favicon": {
+    "$media": "icon.svg"
+   },
+   "contactLabel": "الاتصال بنا",
+   "bookingUrl": "https://calendly.com/foxcode-labs/30min",
+   "languageLabel": "الإنجليزية",
+   "footerCtaTitle": "تواصل معنا",
+   "footerCtaText": "شاركنا رؤيتك — و سنساعدك في صياغة استراتيجية رقمية فعّالة ووضع خارطة طريق واضحة وقابلة للتنفيذ.",
+   "footerCtaNote": "فريقنا سيرد عليك خلال 24 ساعة.",
+   "footerContactLabel": "تواصل معنا",
+   "footerQuoteLabel": "احصل على عرض سعر مجاني",
+   "footerQuoteUrl": "https://tally.so/r/nWQ0zP",
+   "footerVideo": {
+    "$media": "assets/videos/footer2.webm"
+   },
+   "footerAbout": "مؤسسة رقمية إبداعية تهدف إلى الارتقاء بتجارب المستخدم الرقمية من خلال تطوير منتجات قابلة للتوسع تجمع بين الاستراتيجية، والتصميم، والهندسة التقنية الحديثة.",
+   "careerTitle": "الوظائف",
+   "careerText": "هل تبحث عن فرصة عمل؟",
+   "careerEmail": "jobs@foxcod.com",
+   "workTitle": "استفسارات العمل",
+   "workText": "هل ترغب في العمل معنا؟",
+   "workEmail": "info@foxcod.com",
+   "phone": "+968 92896717",
+   "countries": "عمان\nالإمارات\nالسعودية\nقطر",
+   "copyright": "© 2026 فوكس كود. جميع الحقوق محفوظة.",
+   "privacyLabel": "سياسة الخصوصية",
+   "privacyUrl": "/ar/privacy-policy",
+   "deckLabel": "ملف اعمال الشركة",
+   "deckMeta": "PDF . 20 ميغابايت",
+   "deckUrl": "https://drive.google.com/file/d/1D5Ba1RbgceschCG88sWR1cHMyXSWASTr/view",
+   "socialLinks": [
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/company/foxcode",
+     "openInNewTab": true,
+     "variant": "ghost"
+    },
+    {
+     "label": "X",
+     "url": "https://twitter.com",
+     "openInNewTab": true,
+     "variant": "ghost"
+    }
+   ],
+   "defaultSeo": {
+    "metaTitle": "فوكس كود - الشركة الرقمية الأولى في عمان",
+    "metaDescription": "فوكس كود هي الشركة الرقمية الرائدة في عمان، تقدم حلولاً مبتكرة لمجموعة متنوعة من العملاء البارزين. نختص في استراتيجيات رقمية مبتكرة تساعد الشركات على الازدهار في العصر الرقمي. اكتش",
+    "keywords": "شركة رقمية,عمان,حلول رقمية,تطوير الويب,استراتيجيات رقمية,حلول الأعمال",
+    "ogImage": {
+     "$media": "assets/images/og.webp"
+    },
+    "noIndex": false
+   }
+  }
+ }
+}

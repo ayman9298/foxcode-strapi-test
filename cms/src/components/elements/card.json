@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_elements_card",
+  "info": {
+    "displayName": "Card",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "text": {
+      "type": "text"
+    }
+  }
+}

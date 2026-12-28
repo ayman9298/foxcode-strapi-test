@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_sections_industries",
+  "info": {
+    "displayName": "Industries",
+    "icon": "earth"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "description": "Use *text* for brand-coloured highlight, **text** for bold, new line for a line break.",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text"
+    },
+    "items": {
+      "type": "component",
+      "component": "elements.industry",
+      "repeatable": true
+    },
+    "note": {
+      "type": "text",
+      "description": "Use *text* for brand-coloured highlight, **text** for bold, new line for a line break."
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    }
+  }
+}

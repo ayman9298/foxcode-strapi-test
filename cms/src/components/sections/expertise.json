@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_sections_expertise",
+  "info": {
+    "displayName": "Expertise areas",
+    "icon": "puzzle"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text"
+    },
+    "items": {
+      "type": "component",
+      "component": "elements.expertise-item",
+      "repeatable": true
+    }
+  }
+}

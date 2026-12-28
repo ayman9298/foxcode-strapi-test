@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_elements_client_card",
+  "info": {
+    "displayName": "Client card",
+    "icon": "star"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "badges": {
+      "type": "text",
+      "description": "One item per line."
+    }
+  }
+}

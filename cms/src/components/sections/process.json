@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_sections_process",
+  "info": {
+    "displayName": "Agile process",
+    "icon": "layer"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "description": "Use *text* for brand-coloured highlight, **text** for bold, new line for a line break.",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text"
+    },
+    "phases": {
+      "type": "component",
+      "component": "elements.process-phase",
+      "repeatable": true
+    },
+    "metrics": {
+      "type": "component",
+      "component": "elements.metric",
+      "repeatable": true
+    }
+  }
+}

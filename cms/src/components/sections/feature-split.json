@@ -1,0 +1,57 @@
+{
+  "collectionName": "components_sections_feature_split",
+  "info": {
+    "displayName": "Feature split",
+    "icon": "layout"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "description": "Use *text* for brand-coloured highlight, **text** for bold, new line for a line break.",
+      "required": true
+    },
+    "content": {
+      "type": "text",
+      "description": "Blank line = new paragraph"
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    },
+    "tags": {
+      "type": "text",
+      "description": "One item per line."
+    },
+    "logos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "phone",
+        "globe"
+      ],
+      "default": "phone"
+    }
+  }
+}

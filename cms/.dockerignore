@@ -1,0 +1,9 @@
+node_modules
+.tmp
+.cache
+dist
+build
+.env
+public/uploads/*
+seed/.frontend-token
+seed/.admin-password
