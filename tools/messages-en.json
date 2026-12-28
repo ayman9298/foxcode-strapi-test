@@ -1,0 +1,588 @@
+{
+ "header": {
+  "home": "Home",
+  "getInTouch": "Get in Touch",
+  "menu": "Menu",
+  "language": "Language",
+  "english": "English",
+  "arabic": "Arabic",
+  "privacyPolicy": "Privacy and Policy"
+ },
+ "home": {
+  "hero": {
+   "title": "Building <highlight>User-Centric</highlight> <br/> Digital Solutions.",
+   "paragraph": "We build digital experiences that deliver measurable impact through UX strategy, scalable technology, and purposeful design. We help ambitious brands innovate, grow, and lead through digital transformation.",
+   "cta": "🚀  Book 30m session",
+   "hoverText": "We get booked fast🔥,<br/>contact us now ",
+   "info": [
+    {
+     "count": "21M+",
+     "text": "Traffic generated"
+    },
+    {
+     "count": "$$3bn+",
+     "text": "Combined client revenue"
+    }
+   ]
+  },
+  "cta": {
+   "startAProject": "Start a project"
+  },
+  "about": {
+   "paragraph": "<b>Shaping the Digital Standard.</b> We craft human-centered platforms — not just to solve today’s needs, but to scale, evolve, and lead tomorrow.",
+   "experience": {
+    "title": "Redefining the <highlight>Digital Experience</highlight>",
+    "paragraph": "Every session, click, and success story starts with systems built for measurable impact. At Foxcode, we infuse life into every interaction — designing platforms that drive engagement, unlock growth, and deliver long-term digital value across industries and borders."
+   },
+   "cards": [
+    {
+     "count": "+1.7m",
+     "text": "Digital products users"
+    },
+    {
+     "count": "+1.3m",
+     "text": "Combined app downloads"
+    },
+    {
+     "count": "+100",
+     "text": "Success partners"
+    },
+    {
+     "count": "+60",
+     "text": "Projects"
+    },
+    {
+     "count": "+14",
+     "text": "Industries served"
+    }
+   ]
+  },
+  "portfolio": {
+   "subtitle": "Featured digital <br/> Products projects",
+   "title": "Our portfolio includes a diverse range of digital products built to support growth and digital transformation — from B2B platforms to B2C apps, and digital solutions across multiple sectors.",
+   "cta": "View all projects",
+   "oman-oil": {
+    "title": "Fuel, Play, and Earn: A Smart E-Wallet for Everyday Use",
+    "description": "A gamified mobile e-wallet used at 260+ fueling stations. Users can top-up, play games, find stations, send credit, earn points, level up, and unlock exclusive rewards.",
+    "tags": [
+     "Mobile App",
+     "UI/UX Design",
+     "Development"
+    ]
+   },
+   "al-yusr": {
+    "title": "Finance Simplified :Al Yusr financing & leasing mobile application",
+    "description": "A fast, intuitive financing platform built for both individuals and businesses. This mobile app simplifies loan and leasing requests through automated workflows, real-time decisions, and personalized interfaces. positioning Al Yusr as a leading player in fintech innovation.",
+    "tags": [
+     "Mobile App",
+     "UI/UX Design"
+    ]
+   },
+   "ifit": {
+    "title": "Team Wellness, Reinvented: A Gamified Health Experience for Bank Muscat Employees",
+    "description": "A well-being app designed to energize the workplace through friendly team challenges and reward-driven engagement. Built to promote a healthy, connected, and motivated workforce.",
+    "tags": [
+     "Mobile App",
+     "UI/UX Design"
+    ]
+   },
+   "tamluk": {
+    "title": "Bridging Investors and Developers Seamlessly",
+    "description": "Tamluk is a digital crowdfunding platform that makes real estate investment accessible to everyone. It connects individual investors with developers looking to fund high-potential real estate projects. With a secure and intuitive interface, users can browse available opportunities, invest with ease, and monitor progress in real time.",
+    "tags": [
+     "Website",
+     "UI/UX Design",
+     "Development"
+    ]
+   },
+   "projects": [
+    "A digital e-wallet mobile app offering a gamified experience, now utilized at over 260 fueling stations. Users can effortlessly top-up, play games, find stations, send credit to others, and earn points for their activities,  level up their profiles, and unlock exclusive rewards",
+    "An internal gamified well-being app for Bank Muscat, designed to encourage fitness through rewarding activities. The app fosters friendly competition among employees and departments, promoting a healthy lifestyle. ",
+    "A multifaceted digital project for Oman’s official participation in Expo 2020 Dubai. This includes creating an official website and a mobile virtual experience among others, offering users an engaging and immersive showcase of Sultanate Oman’s participation."
+   ]
+  },
+  "services": {
+   "title": "Key <br/> <highlight>services</highlight>",
+   "content": "Our portfolio features a diverse array of digital products crucial for the growth of contemporary businesses. Showcasing B2B solutions, B2C mobile apps, and ",
+   "cards": [
+    "Raise user engagement Through <b>UX Auditing & Design</b>",
+    "Develope Enterprise  Web Solution or  website",
+    "Build an <b> MVP </b> or full cycle Digital Product / App",
+    "<b>Take over </b> your Existing solutions & provide extend support"
+   ],
+   "industries": [
+    "Health care",
+    "Bank & Insurance",
+    "Non- Profits",
+    "Start Ups",
+    "Venture Capitals",
+    "Transportation & Logistics",
+    "Governments",
+    "Tourism & Experience Providers"
+   ]
+  },
+  "playgrounds": {
+   "subtitle": "Our Expertise Areas",
+   "title": "Solving business and product challenges through research-driven strategy, user-centered design, and scalable technology.",
+   "cta": "View all Services",
+   "services": [
+    {
+     "title": "Research Strategy",
+     "text": "Strategic groundwork built on validated insights to define value propositions, user needs, and roadmap direction.",
+     "items": [
+      "user research and testing",
+      "UX & UI Foundations",
+      "UX Monetization Strategy",
+      "Information Architecture"
+     ]
+    },
+    {
+     "title": "Experience Design",
+     "text": "Comprehensive design systems and interactive workflows crafted to deliver intuitive, high-impact user experiences across platforms and touchpoints.",
+     "items": [
+      "Wireframing & Prototyping",
+      "UX & UI Design",
+      "Design Systems Development",
+      "UX Auditing & Evaluation",
+      "Gamification UX strategy",
+      "AR, XR Interface Design",
+      "Accessibility & Inclusive Design"
+     ]
+    },
+    {
+     "title": "Software Engineering",
+     "text": "Enterprise-grade web and mobile platforms engineered for performance, scale, and system-level integration.",
+     "items": [
+      "Frontend & Backend Development",
+      " API Integration & Microservices",
+      "Cloud-Native Architecture",
+      "CI/CD & DevOps Automation",
+      "Mobile App Development",
+      "AI & ML Systems Integration",
+      "Third-Party Systems Integration",
+      "Performance Optimization & Scalability Engineering"
+     ]
+    },
+    {
+     "title": "Scale & Support",
+     "text": "Ongoing optimization, infrastructure, and technical support to ensure products scale with stability, speed, and confidence.",
+     "items": [
+      "Cloud Infrastructure & Hosting",
+      "SLA-Based Maintenance",
+      "Monitoring & Performance Optimization",
+      "Testing & QA Automation",
+      "UX Analytics & Continuous Optimization",
+      "Security & Compliance Management"
+     ]
+    }
+   ]
+  },
+  "featuredProjects": {
+   "subtitle": "Building Impactful Digital <br /> Products Across Industries",
+   "title": "Our deep industry knowledge in digital product design and development empowers us to identify the right challenges, craft effective solutions, and deliver products built for maximum ROI.",
+   "cta": "🚀  Book 30m session",
+   "projects": [
+    {
+     "title": "🔥 Web 3.0",
+     "text": "We help enterprises strengthen their position with Web3 technologies and support startups in launching standout decentralized products."
+    },
+    {
+     "title": "FinTech",
+     "text": "We design innovative financial platforms that improve key business metrics by prioritizing usability, trust, and end-user experience."
+    },
+    {
+     "title": "E-Commerce",
+     "text": "We partner with leading brands to design and develop e-commerce platforms optimized for global standards and high conversion performance."
+    },
+    {
+     "title": "Booking Solutions",
+     "text": "Scalable,robust, and customizable booking portals built for diverse sectors — enhancing the user journey, simplifying reservations, and driving satisfaction."
+    },
+    {
+     "title": "🤖 AI & ML",
+     "text": "We engineer scalable, high-performance architectures for AI and ML products — creating distinct advantages that set digital platforms apart. Our expertise ensures optimized model performance with fewer iterations."
+    },
+    {
+     "title": "Process automation ",
+     "text": "Delivering advanced automation systems that increase operational efficiency, reduce errors, and accelerate workflows across departments."
+    }
+   ]
+  },
+  "agileProcess": {
+   "subtitle": "Digital Products <br /> Agile process",
+   "title": "Our rapid agile process ensures the swift development of digital products from inception to completion. Through a comprehensive full-cycle project flow, we deliver high-quality solutions efficiently, adapting to changing needs and maximizing project success.",
+   "process": [
+    {
+     "title": "Product Strategy",
+     "steps": [
+      "Idea Validation",
+      "Market Research",
+      "Product Positioning",
+      "Functional Documentation"
+     ]
+    },
+    {
+     "title": "UX Design",
+     "steps": [
+      "Ux Research",
+      "User Flows",
+      "Prototyping"
+     ]
+    },
+    {
+     "title": "UI Design",
+     "steps": [
+      "Moodboards",
+      "Visual Design",
+      "Hand-Off"
+     ]
+    },
+    {
+     "title": "Development",
+     "steps": [
+      "System Architecture",
+      "Front-End Dev",
+      "Backend Dev",
+      "QA",
+      "Launch"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "<highlight>Elevating digital <br/> User</highlight> experiences",
+     "cta": "🚀  Book 30m session",
+     "content": "Exceptional product strategy and high-impact UI/UX design form the foundation of every unforgettable digital experience. At Foxcode, we combine research-driven UX, thoughtful interface design, and strategic foresight to craft products that feel intuitive, look stunning, and perform flawlessly. <br />  <br />Our teams excel at transforming complex concepts into clean, purposeful experiences that resonate with users and support business objectives. From first tap to final conversion, we design digital products that people trust — and that brands grow with.",
+     "image": "./assets/images/home/iphone.png",
+     "videoForPhone": "./assets/videos/iphone-video.webm",
+     "intuitive": "Intuitive",
+     "user-centric": "User centric Design",
+     "accessible": "Accessible"
+    },
+    {
+     "title": "<highlight>Future-proof</highlight> <br/> Solutions ",
+     "content": "At Foxcode, we design and build scalable digital platforms engineered for long-term growth. From launching new products to modernizing legacy systems, our solutions are tailored to meet evolving business needs and rising user expectations. <br />  <br /> With deep cross-industry expertise and a strong focus on adaptability, we architect future-ready systems that integrate the latest technologies without compromising on speed, security, or sustainability.",
+     "logos": [
+      "./assets/images/companies/oracle.svg",
+      "./assets/images/companies/google.svg",
+      "./assets/images/companies/aws.svg",
+      "./assets/images/companies/microsoft.svg"
+     ],
+     "backgroundVideo": "./assets/videos/earth_low.mp4"
+    }
+   ]
+  },
+  "industries": {
+   "subtitle": "Industries We Empower <br/> Through Digital Innovation",
+   "question": "<b>Don’t see your industry? </b> This list is not comprehensive. Contact us to learn more and learn about our experience with your industry.",
+   "cta": "Contact Us",
+   "title": "We transform digital experiences and build powerful products across industries, delivering specialised UI/UX consulting and product development solutions that drive engagement, efficiency, and growth for B2B companies, corporations, startups, and beyond.",
+   "industries": [
+    {
+     "id": "enterprise-gov",
+     "title": "Enterprise & Gov",
+     "description": "Scalable platforms, workflow automation, and citizen-facing experiences built to last.",
+     "image": "./assets/images/home/industries/industries.png"
+    },
+    {
+     "id": "ventures",
+     "title": "Emerging Tech Ventures",
+     "description": "Supporting product-led startups with UX strategy and lean MVP development.",
+     "image": "./assets/images/home/industries/ventures.png"
+    },
+    {
+     "id": "fintech",
+     "title": "Fintech",
+     "description": "Secure, user-first platforms for finance, lending, payments, and digital onboarding.",
+     "image": "./assets/images/home/industries/fintech.png"
+    },
+    {
+     "id": "tourism",
+     "title": "Tourism & Experience Providers",
+     "description": "Booking systems, mobile experiences, and digital identities tailored for travel and hospitality.",
+     "image": "./assets/images/home/industries/tourism.png"
+    },
+    {
+     "id": "education",
+     "title": "Education & EdTech",
+     "description": "Engaging learning tools and platforms built for institutions, initiatives, and learners.",
+     "image": "./assets/images/home/industries/education.png"
+    },
+    {
+     "id": "ngos",
+     "title": "NGOs",
+     "description": "Human-centered design that supports impact, fundraising, and program delivery.",
+     "image": "./assets/images/home/industries/ngo.png"
+    },
+    {
+     "id": "transportation",
+     "title": "Transportation & Logistics",
+     "description": "Operational dashboards, tracking systems, and mobile apps that keep things moving.",
+     "image": "./assets/images/home/industries/transportation.png"
+    },
+    {
+     "id": "healthcare",
+     "title": "Healthcare tech",
+     "description": "Digital solutions for patient management, smart booking, and service accessibility - enhancing operational efficiency and care experiences.",
+     "image": "./assets/images/home/industries/health.png"
+    }
+   ]
+  },
+  "testimonials": {
+   "title": "Our <highlight>client’s </highlight> are saying",
+   "cards": [
+    {
+     "name": "Kamal Al Harrasi",
+     "content": "“On behalf Of Omran, I would like to express our gratitude appreciation to Foxcode for their excellent services and performance. Foxcode has successfully delivered multiple projects to Omran which enabled our team to provide The targeted services on time and as planned.”",
+     "jobPosition": "Applications and solutions manager, Omran"
+    },
+    {
+     "name": "Kamal Al Harrasi",
+     "content": "“On behalf Of Omran, I would like to express our gratitude appreciation to Foxcode for their excellent services and performance. Foxcode has successfully delivered multiple projects to Omran which enabled our team to provide The targeted services on time and as planned.”",
+     "jobPosition": "Applications and solutions manager, Omran"
+    }
+   ]
+  },
+  "faq": {
+   "title": "Frequently asked <highlight>Questions</highlight>",
+   "questions": [
+    "$f:props:children:props:children:1:props:children:0:props:content",
+    "$f:props:children:props:children:1:props:children:1:props:content",
+    "$f:props:children:props:children:1:props:children:2:props:content",
+    "$f:props:children:props:children:1:props:children:3:props:content",
+    "$f:props:children:props:children:1:props:children:4:props:content",
+    "$f:props:children:props:children:1:props:children:5:props:content"
+   ],
+   "info": [
+    {
+     "count": "5",
+     "symbol": "X",
+     "text": "Faster Solutions"
+    },
+    {
+     "count": "30",
+     "symbol": "%",
+     "text": "Better Optimization"
+    },
+    {
+     "count": "3",
+     "symbol": "X",
+     "text": "Faster To Market"
+    }
+   ]
+  },
+  "clients": {
+   "title": "<highlight>Adding Value </highlight> <br />To Exceptional Clients",
+   "cards": [
+    "$e:props:children:props:children:1:props:children:0:props:children:0:props:items:0",
+    "$e:props:children:props:children:1:props:children:0:props:children:0:props:items:1",
+    "$e:props:children:props:children:1:props:children:0:props:children:0:props:items:2",
+    "$e:props:children:props:children:1:props:children:0:props:children:0:props:items:3",
+    "$e:props:children:props:children:1:props:children:0:props:children:0:props:items:4",
+    "$e:props:children:props:children:1:props:children:0:props:children:0:props:items:5",
+    "$e:props:children:props:children:1:props:children:1:props:children:0:props:items:0",
+    "$e:props:children:props:children:1:props:children:1:props:children:0:props:items:1",
+    "$e:props:children:props:children:1:props:children:1:props:children:0:props:items:2",
+    "$e:props:children:props:children:1:props:children:1:props:children:0:props:items:3",
+    "$e:props:children:props:children:1:props:children:1:props:children:0:props:items:4",
+    "$e:props:children:props:children:1:props:children:1:props:children:0:props:items:5"
+   ]
+  },
+  "contact": {
+   "title": "Have a project in mind? Let’s connect.",
+   "subtitle": "We’ll schedule a call to discuss the project. Following discovery sessions, we’ll proceed with a structured proposal and timeline.",
+   "card": {
+    "title": "Want to learn more about Foxcode ? <text>Check our profile</text>",
+    "action": "View our Company Deck"
+   },
+   "bookACall": "Not Interested in submitting the form? <link>Book A Call Directly</link>"
+  }
+ },
+ "footer": {
+  "cta": {
+   "title": "Let’s talk",
+   "paragraph": "Share your vision — we’ll help you shape the right digital strategy and define a clear, actionable roadmap. <text>Expect a response from our team within 24 hours.</text>",
+   "contactUs": "Contact us",
+   "freeQuotation": "Get free quotation"
+  },
+  "paragraph": "A UX-driven digital partner building scalable products through strategy, design, and modern engineering.",
+  "career": {
+   "title": "Career",
+   "paragraph": "Looking for a job opportunity?"
+  },
+  "work": {
+   "title": "Work inquiries",
+   "paragraph": "Interested in working with us?"
+  },
+  "rights": "© 2025 Foxcode. All Rights Reserved ",
+  "countries": [
+   "Oman",
+   "UAE",
+   "KSA",
+   "Qatar"
+  ],
+  "privacyPolicy": "Privacy Policy",
+  "companyDeck": "Company Deck",
+  "companyDeckPDF": "PDF · 20 mb"
+ },
+ "ContactPage": {
+  "success": "✅ Your request has been sent. We’ll get back to you within 24 hours!",
+  "title": {
+   "first": "Let's",
+   "highlighted": "Talk!"
+  },
+  "subtitle": {
+   "line1": "Share your project requirements through the form below",
+   "line2": "or send us an email at contact@foxcod.com.",
+   "line3": "We replay within 24 hours"
+  },
+  "form": {
+   "name": "Name",
+   "company": "Company Name",
+   "email": "Email",
+   "phone": "Phone Number",
+   "description": "Project description",
+   "budget": "Project budget",
+   "submitButton": "Send Your Request"
+  },
+  "budgetOptions": {
+   "10k30k": "$$10k - $30k",
+   "30k60k": "$$30k - $60k",
+   "60k200k": "$$60k - $200k",
+   "200kPlus": "$$200k+"
+  },
+  "validation": {
+   "nameRequired": "Name must be at least 2 characters",
+   "companyRequired": "Company name is required",
+   "emailInvalid": "Please enter a valid email address",
+   "phoneInvalid": "Please enter a valid phone number",
+   "descriptionRequired": "Please provide a project description (at least 10 characters)"
+  },
+  "meeting": {
+   "title": "Prefer to discuss over a meeting ?",
+   "description": {
+    "line1": "Our team will support you in finalizing your project roadmap",
+    "line2": "and learning about your scope in the process."
+   },
+   "button": "🚀 Book 30m session",
+   "imageAlt": "Meeting Background"
+  },
+  "quotation": {
+   "title": "Need us to prepare a Quotation for your project ?",
+   "description": {
+    "line1": "Provide your project information and details and our team",
+    "line2": "will create a custom quotation for your project"
+   },
+   "button": "Request quotation",
+   "imageAlt": "Quotation Background"
+  }
+ },
+ "cookieConsent": {
+  "title": "Your privacy matters to us",
+  "description": "We use cookies to enhance site performance, personalize content, and deliver better user experiences.",
+  "agreement": "By clicking \"<accept>Accept</accept>\", you agree to the use of cookies as outlined in our",
+  "privacyPolicy": "Privacy Policy",
+  "acceptAll": "Accept all",
+  "decline": "Decline",
+  "resetPreferences": "Reset Cookie Preferences"
+ },
+ "privacy": {
+  "title": "<highlight>Privacy </highlight>Policy",
+  "lastUpdated": "Last updated: May 27, 2025",
+  "intro": "Foxcode Experience Labs (\"Foxcode\", \"we\", \"our\", or \"us\") values your privacy and is committed to protecting the personal information of our website visitors, clients, and partners. This Privacy Policy outlines how we collect, use, disclose, and safeguard your data when you visit our website or engage with our digital services.",
+  "summary": "Summary",
+  "section1": {
+   "title": "1. Information We Collect",
+   "description": "We may collect the following categories of information:",
+   "personalInfo": {
+    "title": "a. Personal Information",
+    "description": "When you fill out contact forms, sign up for services, or engage with us through email, we may collect:",
+    "item1": "Name",
+    "item2": "Email address",
+    "item3": "Phone number",
+    "item4": "Company name",
+    "item5": "Job title"
+   },
+   "technicalInfo": {
+    "title": "b. Technical Information",
+    "description": "When you visit our website, we may automatically collect:",
+    "item1": "IP address",
+    "item2": "Browser type and version",
+    "item3": "Device type",
+    "item4": "Pages visited and time spent",
+    "item5": "Cookies and usage data"
+   },
+   "businessInfo": {
+    "title": "c. Business Information",
+    "content": "If you are a client or partner, we may process additional business-related data to deliver our services."
+   }
+  },
+  "section2": {
+   "title": "2. How We Use Your Information",
+   "description": "We use your information to:",
+   "item1": "Respond to your inquiries and support requests",
+   "item2": "Deliver software development, UX/UI, and consultancy services",
+   "item3": "Customize and enhance your website experience",
+   "item4": "Communicate updates, offers, and thought leadership (only with your consent)",
+   "item5": "Analyze site usage for performance improvements",
+   "footer": "Ensure compliance with legal, contractual, and regulatory obligations"
+  },
+  "section3": {
+   "title": "3. Sharing and Disclosure",
+   "description": "We do not sell or rent your personal data. We may share it with:",
+   "item1": "Trusted service providers who help operate our website and internal systems (e.g., hosting providers, analytics platforms)",
+   "item2": "Strategic partners for project collaboration (under NDA or data processing agreements)",
+   "item3": "Government or regulatory bodies if required by law or to protect legal rights",
+   "footer": "All such third parties are contractually obligated to handle your information securely and only for specified purposes."
+  },
+  "section4": {
+   "title": "4. Data Retention",
+   "description": "We retain your data only for as long as necessary:",
+   "item1": "To fulfill the purpose it was collected for",
+   "item2": "To comply with legal or regulatory requirements",
+   "item3": "To support project continuity (e.g., support tickets, active contracts)"
+  },
+  "section5": {
+   "title": "5. Cookies and Tracking Technologies",
+   "description": "Our site uses cookies and similar tools to:",
+   "item1": "Maintain user sessions",
+   "item2": "Analyze site performance and traffic",
+   "item3": "Provide targeted communication",
+   "footer": "You can manage your cookie preferences through your browser settings."
+  },
+  "section6": {
+   "title": "6. Data Security",
+   "description": "Foxcode follows industry-standard security protocols to protect your data:",
+   "item1": "Encrypted data transmission (HTTPS/SSL)",
+   "item2": "Secure storage on protected servers",
+   "item3": "Access controls and audit logs",
+   "item4": "Regular system updates and threat monitoring",
+   "footer": "We continually evolve our practices in line with emerging threats and regulatory requirements across the GCC and international standards (e.g., GDPR where applicable)."
+  },
+  "section7": {
+   "title": "7. Your Rights",
+   "description": "You have the right to:",
+   "item1": "Access the data we hold about you",
+   "item2": "Correct inaccuracies",
+   "item3": "Request deletion (subject to legal obligations)",
+   "item4": "Opt out of marketing communications",
+   "footer": "To exercise your rights, please contact us at info@foxcod.com."
+  },
+  "section8": {
+   "title": "8. International and Local Compliance",
+   "description": "As a company headquartered in Oman and operating across the GCC and MENA regions, we ensure our practices align with:",
+   "item1": "Omani data protection regulations",
+   "item2": "GCC cybersecurity frameworks",
+   "item3": "Best international standards (e.g., GDPR principles, where relevant)"
+  },
+  "section9": {
+   "title": "9. Changes to This Policy",
+   "content": "We may update this policy to reflect changes in our practices or applicable laws. When we do, we'll revise the \"last updated\" date and post the updated version on this page."
+  },
+  "section10": {
+   "title": "10. Contact Us",
+   "description": "If you have questions or concerns about this Privacy Policy, please reach out to us:",
+   "contact": "📧 info@foxcod.com"
+  }
+ }
+}

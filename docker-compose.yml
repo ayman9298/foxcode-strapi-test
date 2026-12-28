@@ -1,0 +1,58 @@
+# Full stack: Postgres + Strapi CMS + Next.js website.
+#   1) cp .env.example .env   and fill in secrets
+#   2) docker compose up -d db cms           (first boot imports the demo content when SEED_ON_BOOT=true)
+#   3) copy the token from cms/seed/.frontend-token into STRAPI_API_TOKEN in .env
+#   4) docker compose up -d --build web
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: strapi
+      POSTGRES_USER: strapi
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD}
+    volumes: [db-data:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U strapi"], interval: 5s, retries: 10 }
+
+  cms:
+    build: ./cms
+    restart: unless-stopped
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      DATABASE_CLIENT: postgres
+      DATABASE_URL: postgres://strapi:${DATABASE_PASSWORD}@db:5432/strapi
+      APP_KEYS: ${APP_KEYS}
+      API_TOKEN_SALT: ${API_TOKEN_SALT}
+      ADMIN_JWT_SECRET: ${ADMIN_JWT_SECRET}
+      JWT_SECRET: ${JWT_SECRET}
+      TRANSFER_TOKEN_SALT: ${TRANSFER_TOKEN_SALT}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+      PUBLIC_URL: ${CMS_PUBLIC_URL}
+      FRONTEND_URL: http://web:3000
+      CORS_ORIGINS: ${SITE_URL}
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET}
+      SEED_ON_BOOT: ${SEED_ON_BOOT:-false}
+    volumes:
+      - uploads:/app/public/uploads
+      - ./cms/seed:/app/seed
+    ports: ["1337:1337"]
+
+  web:
+    build:
+      context: ./web
+      args:
+        STRAPI_URL: http://cms:1337
+        STRAPI_API_TOKEN: ${STRAPI_API_TOKEN}
+    restart: unless-stopped
+    depends_on: [cms]
+    environment:
+      STRAPI_URL: http://cms:1337
+      STRAPI_API_TOKEN: ${STRAPI_API_TOKEN}
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET}
+      SITE_URL: ${SITE_URL}
+      NOINDEX: ${NOINDEX:-false}
+    ports: ["3000:3000"]
+
+volumes:
+  db-data:
+  uploads:

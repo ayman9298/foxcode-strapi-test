@@ -1,0 +1,128 @@
+{
+ "faq": [
+  {
+   "question": "How do you combine UX design with technology to deliver better digital products?",
+   "answer": "We approach product development through an integrated model where user experience and technology strategy move in parallel. By aligning human-centered design with scalable architecture, we ensure each solution is not only usable — but meaningful, efficient, and aligned with your business goals. It’s a model that consistently delivers products people adopt, and organizations grow with."
+  },
+  {
+   "question": "What quality assurance processes do you follow during and after development?",
+   "answer": "Our QA framework is embedded into every development phase — from code reviews and automated testing to usability validation and stress testing. What sets us apart is our alignment between technical quality and business expectations. We don’t just verify functionality — we assure reliability, performance, and long-term maintainability."
+  },
+  {
+   "question": "How do you ensure software security and compliance with data protection standards?",
+   "answer": "We follow a proactive security-by-design approach, applying best practices in encryption, API security, and infrastructure hardening. Our processes are aligned with industry compliance standards such as GDPR and ISO, ensuring sensitive data is handled with full accountability — whether for public entities, regulated industries, or internal platforms."
+  },
+  {
+   "question": "Can you integrate with our current systems and add new features?",
+   "answer": "Yes — our team is experienced in working with both legacy and modern systems. We ensure new components are integrated seamlessly, with minimal disruption, and always designed for interoperability. Whether through custom APIs, microservices, or staged rollouts, our focus is on delivering added value within your current ecosystem."
+  },
+  {
+   "question": "Do you offer post-launch support, maintenance, and performance optimization?",
+   "answer": "Absolutely. Our engagement doesn’t stop at launch. we provide structured post-delivery support that includes SLA-based maintenance, performance tracking, proactive enhancements, and continuous optimization. We treat support not as a handoff, but as an ongoing strategic partnership."
+  },
+  {
+   "question": "I only have a rough idea — can you help define the roadmap and MVP strategy?",
+   "answer": "Yes. We regularly work with organizations at the ideation stage. Through structured discovery sessions, stakeholder alignment, and technical planning, we help define a clear MVP scope with the right technologies and roadmap. The goal is always to reduce uncertainty and move toward early, validated delivery."
+  }
+ ],
+ "clientRows": [
+  [
+   {
+    "logo": "./assets/images/home/logos/oman-oil.svg",
+    "description": "We collaborated with Oman Oil, a leading fuel and lubricant distributor in Oman, to revamp their e-wallet app, enhancing user experience, introducing new features, and optimizing system integrations to support their digital growth.",
+    "badges": [
+     "fueling",
+     "Rewarding"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/bank-muskat.svg",
+    "description": "Bank Muscat is one of Oman’s leading financial institutions. Our work with the bank included designing a gamified wellness app to promote employee health and a cardless ATM withdrawal experience through a secure, mobile-based system.",
+    "badges": [
+     "Banking"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/elyusr.svg",
+    "description": "We collaborated with Al Yusr, a prominent financing and leasing company, to enhance their digital experience. Our work included designing a user-friendly mobile app and in-branch kiosk that automate key services, reduce friction in financial processes, and improve overall customer satisfaction.",
+    "badges": [
+     "Finance",
+     "Leasing"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/tamluk.svg",
+    "description": "Tamaluk is a real estate crowdfunding platform connecting investors with developers. We partnered with them to define the MVP, design the UI/UX, and deliver a full end-to-end platform focused on security, trust, and community growth.",
+    "badges": [
+     "crowdfunding",
+     "investing"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/expo.svg",
+    "description": "We developed an official, interactive website to represent the Sultanate of Oman at Dubai Expo 2020. The site combined an elegant, easy-to-use interface with immersive content, showcasing Oman’s rich culture and innovations through a seamless and engaging experience.",
+    "badges": [
+     "Website",
+     "Culture"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/who.svg",
+    "description": "We partnered with the WHO and the Ministry of Health to design and develop a digital platform for the Promoting Health in Schools Initiative. The platform enables schools to register, compete, and track their progress, fostering healthy habits and encouraging a culture of positive competition across Oman’s educational sector.",
+    "badges": [
+     "Education",
+     "Health"
+    ]
+   }
+  ],
+  [
+   {
+    "logo": "./assets/images/home/logos/intajee.svg",
+    "description": "We collaborated with OMRAN to design and develop a digital marketplace aimed at boosting In-Country Value (ICV) by connecting Omani suppliers, SMEs, and Riyada cardholders with business opportunities. The platform empowers local sourcing and was built to serve OMRAN Group and partners initially, with a sustainable model to scale across Oman’s tourism and hospitality industry.",
+    "badges": [
+     "Tourism",
+     "Hospitality"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/omran.svg",
+    "description": "OMRAN is a Government-owned company focused on driving growth in Oman’s tourism sector. We collaborated with OMRAN to enhance their platform’s performance through improved speed, security, and overall functionality. Additionally, we redesigned the platform’s UI/UX to enhance both the user interface and the user experience.",
+    "badges": [
+     "Tourism",
+     "Hospitality"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/urban.svg",
+    "description": "Designed and developed a digital mobile app to enhance the workshop booking experience for event guests. The app streamlines the booking process and provides better control over attendee management, ensuring a seamless and user-friendly interaction for visitors.",
+    "badges": [
+     "Events",
+     "Booking"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/mowasalat.svg",
+    "description": "We collaborated with Mwasalat, Oman’s largest public bus operator, to design a user-friendly mobile app that simplifies station exploration, bus tracking, and ticket information access.",
+    "badges": [
+     "Transportation"
+    ]
+   },
+   {
+    "logo": "./assets/images/home/logos/adventures.svg",
+    "description": "We partnered with Oman Adventures — the home of thrilling experiences like the world’s longest zipline over water and rich cultural adventures in the Sultanate of Oman — to design, develop, and maintain their website, creating an engaging digital gateway to their unique offerings",
+    "badges": [
+     "Tourism",
+     "Adventures"
+    ]
+   },
+   {
+    "logo": "assets/images/home/logos/alrahma.svg",
+    "description": "We supported Al Rahma Association — a charitable organization dedicated to helping less fortunate families across Oman — by designing and developing the platform for their major fundraising campaign, \"ريالكم مليون\". The digital platform was built to engage the community and drive donations toward building the largest sustainable charitable center for the association.",
+    "badges": [
+     "Charity",
+     "Donation"
+    ]
+   }
+  ]
+ ]
+}

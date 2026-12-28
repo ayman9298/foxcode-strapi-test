@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+.env
+.env.local
+.netlify
+cms/.tmp/
+cms/.cache/
+cms/build/
+cms/public/uploads/*
+!cms/public/uploads/.gitkeep
+cms/seed/.frontend-token
+cms/seed/.admin-password
+cms/seed/secrets/

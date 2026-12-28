@@ -1,0 +1,57 @@
+# Live test stack for a Hostinger VPS (Docker Manager): database = Supabase Postgres.
+# Required env (set in Hostinger's project environment):
+#   DATABASE_URL  postgres://strapi.<project-ref>:<password>@aws-0-<region>.pooler.supabase.com:5432/postgres
+#   PUBLIC_HOST   the VPS IP or domain, e.g. 203.0.113.10
+#   APP_KEYS API_TOKEN_SALT ADMIN_JWT_SECRET JWT_SECRET TRANSFER_TOKEN_SALT ENCRYPTION_KEY REVALIDATE_SECRET
+services:
+  cms:
+    build: ./cms
+    restart: unless-stopped
+    environment:
+      DATABASE_CLIENT: postgres
+      DATABASE_URL: ${DATABASE_URL}
+      DATABASE_SCHEMA: strapi
+      DATABASE_SSL: "true"
+      DATABASE_SSL_REJECT_UNAUTHORIZED: "false"
+      DATABASE_POOL_MIN: "0"
+      DATABASE_POOL_MAX: "5"
+      APP_KEYS: ${APP_KEYS}
+      API_TOKEN_SALT: ${API_TOKEN_SALT}
+      ADMIN_JWT_SECRET: ${ADMIN_JWT_SECRET}
+      JWT_SECRET: ${JWT_SECRET}
+      TRANSFER_TOKEN_SALT: ${TRANSFER_TOKEN_SALT}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY}
+      PUBLIC_URL: http://${PUBLIC_HOST}:1337
+      FRONTEND_URL: http://web:3000
+      CORS_ORIGINS: http://${PUBLIC_HOST}
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET}
+      FRONTEND_TOKEN_FILE: /app/seed/secrets/.frontend-token
+      SEED_ON_BOOT: "true"           # imports content + creates the site token once; skips when content exists
+    volumes:
+      - uploads:/app/public/uploads
+      - seed-secrets:/app/seed/secrets
+    ports: ["1337:1337"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:1337/_health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      retries: 30
+      start_period: 60s
+
+  web:
+    build: ./web
+    restart: unless-stopped
+    depends_on: { cms: { condition: service_healthy } }
+    environment:
+      STRAPI_URL: http://cms:1337
+      STRAPI_TOKEN_FILE: /secrets/.frontend-token
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET}
+      SITE_URL: http://${PUBLIC_HOST}
+      NEXT_PUBLIC_DEFAULT_LOCALE: ar
+      NOINDEX: "true"
+    volumes:
+      - seed-secrets:/secrets:ro
+    ports: ["80:3000"]
+
+volumes:
+  uploads:
+  seed-secrets:
